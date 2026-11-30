@@ -1,5 +1,7 @@
 import { lazy, Suspense, useEffect } from 'react';
-import { BarChart3, FileText, HandCoins, History as HistoryIcon, Home, Settings as Cog } from 'lucide-react';
+import { BarChart3, CircleUserRound, FileText, HandCoins, History as HistoryIcon, Home, Settings as Cog } from 'lucide-react';
+import { useOptionalAuth } from './cloud/auth';
+import { Account } from './cloud/Account';
 import { useData } from './hooks/data';
 import { navigate, useRoute } from './lib/router';
 import { applyTheme } from './lib/theme';
@@ -28,11 +30,14 @@ const TITLES: Record<string, string> = {
   historique: 'Historique',
   stats: 'Statistiques',
   reglages: 'Réglages',
+  compte: 'Mon compte',
 };
 
 export default function App() {
   const route = useRoute();
   const { ready, settings, ledger } = useData();
+  // null en mode personnel (sans plateforme) : rien ne change alors dans l'application.
+  const auth = useOptionalAuth();
   const page = route[0] ?? '';
 
   useEffect(() => {
@@ -53,6 +58,7 @@ export default function App() {
   else if (page === 'historique') content = <History />;
   else if (page === 'stats') content = <Suspense fallback={<div className="py-20 text-center muted">Chargement…</div>}><Stats /></Suspense>;
   else if (page === 'reglages') content = <Settings />;
+  else if (page === 'compte' && auth) content = <Account />;
   else content = <Today />;
 
   return (
@@ -64,6 +70,11 @@ export default function App() {
             {ledger.totalDue > 0 && page !== 'patron' && (
               <button onClick={() => navigate('patron')} className="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold tabular-nums text-amber-600 dark:text-amber-400" aria-label="Montant dû par le patron">
                 Dû {formatMoney(ledger.totalDue)}
+              </button>
+            )}
+            {auth && (
+              <button aria-label="Mon compte" onClick={() => navigate('compte')} className={`rounded-full p-2.5 ${page === 'compte' ? 'text-indigo-500' : 'muted'}`}>
+                <CircleUserRound size={22} />
               </button>
             )}
             <button aria-label="Réglages" onClick={() => navigate('reglages')} className={`rounded-full p-2.5 ${page === 'reglages' ? 'text-indigo-500' : 'muted'}`}>

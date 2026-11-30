@@ -29,6 +29,14 @@ input, select, textarea { font-size: 16px; }
   .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400; }
   .muted { @apply text-slate-500 dark:text-slate-400; }
   .section-title { @apply mb-2 mt-6 px-1 text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400; }
+
+  /* ───── Plateforme restaurant : thème clair blanc / bleu ciel ───── */
+  .btn-sky { @apply btn bg-sky-500 text-white shadow-md shadow-sky-500/25 hover:bg-sky-600; }
+  .btn-soft { @apply btn bg-sky-50 text-sky-700 hover:bg-sky-100; }
+  .p-card { @apply rounded-2xl border border-sky-100 bg-white shadow-[0_2px_12px_-4px_rgba(14,165,233,0.15)]; }
+  .p-field { @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-3 text-slate-900 outline-none transition focus:border-sky-400 focus:ring-4 focus:ring-sky-400/20; min-height: 48px; }
+  .p-label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
 }
 :root.dark { color-scheme: dark; }
 

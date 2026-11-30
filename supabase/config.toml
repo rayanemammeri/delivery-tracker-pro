@@ -1,0 +1,5 @@
+# Réglages des fonctions serveur (utilisés si on déploie un jour avec l'outil « supabase »).
+# admin-users vérifie elle-même que l'appelant est un administrateur connecté :
+# la vérification « legacy JWT » de Supabase est donc désactivée (recommandé par Supabase).
+[functions.admin-users]
+verify_jwt = false

@@ -12,6 +12,7 @@
     "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "2.119.2",
     "dexie": "4.0.11",
     "dexie-react-hooks": "1.1.7",
     "jspdf": "3.0.1",
@@ -22,6 +23,7 @@
     "recharts": "2.15.3"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
     "@types/react": "18.3.20",
     "@types/react-dom": "18.3.6",
     "@vitejs/plugin-react": "4.4.1",

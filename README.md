@@ -52,6 +52,22 @@ l'iPhone sur le même Wi-Fi (pour essayer seulement : l'installation PWA demande
 - Pourboires MACHINE : jamais considérés comme remis automatiquement. Une remise du patron couvre d'abord la
   journée choisie (si précisée), sinon les montants dus les plus anciens. Les pourboires CASH ne sont jamais dus par le patron.
 
+## Plateforme restaurant (en construction)
+
+Sans fichier `.env`, l'application reste en **mode personnel** (100 % sur le téléphone, comme avant).
+Avec un fichier `.env` (voir `.env.example`), elle devient une plateforme connectée à Supabase avec 3 rôles :
+
+| Rôle | Accès |
+|---|---|
+| Administrateur | Restaurants et comptes (création, désactivation, mots de passe) |
+| Patron | Les données de **son** restaurant uniquement |
+| Livreur | Son compte ; l'application livreur |
+
+- `supabase/migrations/` : tables et règles de sécurité (RLS), à exécuter dans Supabase → SQL Editor.
+- `supabase/premier-admin.sql` : fait de votre compte l'administrateur (une seule fois).
+- `supabase/functions/admin-users/` : fonction serveur qui crée les comptes (la clé secrète reste sur le serveur).
+- `tests/rls.test.ts` : vérifie les permissions dans un vrai PostgreSQL en mémoire (PGlite).
+
 ## Architecture
 
 ```
