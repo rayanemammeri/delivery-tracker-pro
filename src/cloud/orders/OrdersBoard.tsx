@@ -207,6 +207,9 @@ function OrderCard({
   // Le patron ne « prend » pas une adresse à la place d'un livreur (pas d'attribution) :
   // il peut seulement corriger le livreur une fois l'adresse prise.
   const shownButtons = isLivreur ? buttons : buttons.filter((b) => !(o.status === 'nouvelle' && (b.s === 'en_cours' || b.s === 'livree')));
+  const isPrimary = (b: (typeof buttons)[number]) => b.s === 'livree' || (b.s === 'en_cours' && o.status === 'nouvelle');
+  const primary = shownButtons.filter(isPrimary);
+  const secondary = shownButtons.filter((b) => !isPrimary(b));
 
   return (
     <article className={`card p-4 ${o.status === 'annulee' ? 'opacity-60' : ''} ${mine && o.status === 'en_cours' ? 'ring-2 ring-amber-400/60' : ''}`} aria-busy={busy}>
@@ -286,10 +289,22 @@ function OrderCard({
         </label>
       )}
 
-      {shownButtons.length > 0 && (
-        <div className="mt-2 flex flex-wrap gap-2">
-          {shownButtons.map((b) => (
+      {/* Gros boutons : avancer (Je la prends, Livrée). « Livrée » occupe toute la largeur
+          dès qu'elle est seule, pour qu'un doigt habitué ne tombe jamais sur un autre bouton. */}
+      {primary.length > 0 && (
+        <div className="mt-2 flex gap-2">
+          {primary.map((b) => (
             <button key={b.s + b.label} className={`btn flex-1 ${b.cls}`} disabled={disabled} onClick={() => void go(b.s)}>
+              {b.icon} {b.label}
+            </button>
+          ))}
+        </div>
+      )}
+      {/* Petits boutons : revenir en arrière ou annuler, séparés pour éviter les erreurs */}
+      {secondary.length > 0 && (
+        <div className={`flex flex-wrap justify-end gap-2 ${primary.length ? 'mt-3 border-t border-slate-100 pt-2 dark:border-white/5' : 'mt-2'}`}>
+          {secondary.map((b) => (
+            <button key={b.s + b.label} className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold transition hover:bg-slate-100 disabled:opacity-40 dark:hover:bg-white/10 ${b.cls.includes('rose') ? 'text-rose-600 dark:text-rose-400' : 'muted'}`} disabled={disabled} onClick={() => void go(b.s)}>
               {b.icon} {b.label}
             </button>
           ))}
