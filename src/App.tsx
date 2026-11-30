@@ -1,7 +1,8 @@
 import { lazy, Suspense, useEffect } from 'react';
-import { BarChart3, CircleUserRound, FileText, HandCoins, History as HistoryIcon, Home, Settings as Cog } from 'lucide-react';
+import { BarChart3, CircleUserRound, FileText, HandCoins, History as HistoryIcon, Home, MapPinned, Settings as Cog } from 'lucide-react';
 import { useOptionalAuth } from './cloud/auth';
 import { Account } from './cloud/Account';
+import { OrdersBoard } from './cloud/orders/OrdersBoard';
 import { useData } from './hooks/data';
 import { navigate, useRoute } from './lib/router';
 import { applyTheme } from './lib/theme';
@@ -31,7 +32,11 @@ const TITLES: Record<string, string> = {
   stats: 'Statistiques',
   reglages: 'Réglages',
   compte: 'Mon compte',
+  adresses: 'Adresses',
 };
+
+// Onglet ajouté seulement pour un livreur connecté à la plateforme
+const ORDERS_TAB = { path: 'adresses', label: 'Adresses', icon: MapPinned };
 
 export default function App() {
   const route = useRoute();
@@ -39,6 +44,8 @@ export default function App() {
   // null en mode personnel (sans plateforme) : rien ne change alors dans l'application.
   const auth = useOptionalAuth();
   const page = route[0] ?? '';
+  const restaurantId = auth?.profile?.restaurant_id ?? null;
+  const tabs = restaurantId ? [TABS[0], ORDERS_TAB, ...TABS.slice(1)] : TABS;
 
   useEffect(() => {
     if (ready) applyTheme(settings.theme); // attendre les réglages pour ne pas écraser le thème choisi
@@ -59,6 +66,7 @@ export default function App() {
   else if (page === 'stats') content = <Suspense fallback={<div className="py-20 text-center muted">Chargement…</div>}><Stats /></Suspense>;
   else if (page === 'reglages') content = <Settings />;
   else if (page === 'compte' && auth) content = <Account />;
+  else if (page === 'adresses' && restaurantId && auth?.profile) content = <OrdersBoard restaurantId={restaurantId} role={auth.profile.role} me={auth.profile.id} />;
   else content = <Today />;
 
   return (
@@ -89,8 +97,8 @@ export default function App() {
       </main>
 
       <nav className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t border-slate-200/70 bg-white/85 backdrop-blur-xl dark:border-white/5 dark:bg-[#0e131d]/85" aria-label="Navigation principale">
-        <div className="mx-auto grid max-w-2xl grid-cols-5">
-          {TABS.map((t) => {
+        <div className={`mx-auto grid max-w-2xl ${tabs.length === 6 ? 'grid-cols-6' : 'grid-cols-5'}`}>
+          {tabs.map((t) => {
             const active = page === t.path;
             const Icon = t.icon;
             return (

@@ -4,6 +4,7 @@ import { Shell } from '../Shell';
 import { useAuth } from '../auth';
 import { supabase, type Profile, type Restaurant } from '../supabase';
 import { formatMoney } from '../../lib/money';
+import { OrdersBoard } from '../orders/OrdersBoard';
 
 /**
  * Espace PATRON — version de départ (étape 1).
@@ -49,8 +50,9 @@ export function PatronApp() {
     >
       {error && <p className="mb-4 rounded-xl bg-rose-50 px-4 py-3 text-sm text-rose-600">{error}</p>}
 
-      <div className="grid gap-6 lg:grid-cols-3">
-        <section className="p-card p-5">
+      <div className="grid items-start gap-6 lg:grid-cols-3">
+        <section className="space-y-6 lg:order-2">
+        <div className="p-card p-5">
           <div className="flex items-center gap-3">
             <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-100 text-sky-600"><Building2 size={22} /></div>
             <div className="min-w-0">
@@ -63,12 +65,12 @@ export function PatronApp() {
           <div className="mt-5 rounded-2xl bg-gradient-to-br from-sky-500 to-sky-400 p-5 text-white shadow-lg shadow-sky-500/20">
             <div className="flex items-center gap-2 text-sm font-semibold opacity-90"><Sparkles size={16} /> Bientôt ici</div>
             <p className="mt-2 text-sm leading-relaxed opacity-95">
-              La carte en direct, les adresses de livraison, les shifts, les pourboires et les paiements de vos livreurs arrivent dans les prochaines étapes.
+              La carte en direct, les shifts, les pourboires et les paiements de vos livreurs arrivent dans les prochaines étapes.
             </p>
           </div>
-        </section>
+        </div>
 
-        <section className="p-card overflow-hidden lg:col-span-2">
+        <div className="p-card overflow-hidden">
           <div className="flex items-center justify-between border-b border-sky-50 px-5 py-4">
             <h2 className="font-bold text-slate-900">Mes livreurs</h2>
             <span className="chip bg-sky-50 text-sky-700">{team.filter((t) => t.active).length} actif(s)</span>
@@ -90,6 +92,12 @@ export function PatronApp() {
               ))}
             </ul>
           )}
+        </div>
+        </section>
+
+        <section className="lg:order-1 lg:col-span-2" aria-labelledby="orders-title">
+          <h2 id="orders-title" className="mb-3 text-lg font-extrabold text-slate-900">Adresses de livraison</h2>
+          {profile?.restaurant_id && <OrdersBoard restaurantId={profile.restaurant_id} role={profile.role} me={profile.id} compact />}
         </section>
       </div>
     </Shell>

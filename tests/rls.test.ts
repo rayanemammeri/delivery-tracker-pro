@@ -24,6 +24,7 @@ const SUPABASE_STUB = `
   grant usage on schema auth to anon, authenticated, service_role;
   grant execute on function auth.uid() to anon, authenticated, service_role;
   alter default privileges in schema public revoke execute on functions from public;
+  create publication supabase_realtime;
 `;
 
 // Identifiants fixes pour les comptes de test
@@ -174,6 +175,124 @@ describe('Compte désactivé', () => {
     expect(ids(rows)).toEqual([U.patronB]); // voit seulement sa propre fiche (pour afficher « compte désactivé »)
     expect((await as(U.patronB, 'select id from public.restaurants')).length).toBe(0);
     await db.query(`update public.profiles set active = true where id = $1`, [U.patronB]);
+  });
+});
+
+// ═══════════════ Étape 2 : adresses de livraison partagées ═══════════════
+type Order = { id: string; number: number; status: string; driver_id: string | null; created_by: string | null; started_at: string | null; delivered_at: string | null; cancelled_at: string | null; address: string };
+const ins = (who: string) => as<Order>(who, `insert into public.orders (restaurant_id, address) values ($1, '12 rue des Lilas') returning *`, [R.A]);
+const setStatus = (who: string, id: string, status: string) =>
+  as<Order>(who, `update public.orders set status = $2 where id = $1 returning *`, [id, status]);
+
+describe('Adresses : ajout et visibilité', () => {
+  it("un livreur ajoute une adresse : numéro du jour, statut « Nouvelle », auteur forcé", async () => {
+    // Même s'il essaie de tricher sur le statut ou le livreur, la base remet les bonnes valeurs.
+    const [o] = await as<Order>(U.livreurA1, `insert into public.orders (restaurant_id, address, status, driver_id, created_by) values ($1, '  5 av. du Parc ', 'livree', $2, $2) returning *`, [R.A, U.livreurA2]);
+    expect(o.number).toBe(1);
+    expect(o.status).toBe('nouvelle');
+    expect(o.driver_id).toBeNull();
+    expect(o.created_by).toBe(U.livreurA1);
+    expect(o.address).toBe('5 av. du Parc');
+  });
+  it('le patron ajoute aussi : numéro suivant', async () => {
+    const [o] = await ins(U.patronA);
+    expect(o.number).toBe(2);
+  });
+  it('tous les livreurs du restaurant voient toutes les adresses (partagées)', async () => {
+    expect((await as(U.livreurA2, 'select id from public.orders')).length).toBe(2);
+    expect((await as(U.patronA, 'select id from public.orders')).length).toBe(2);
+  });
+  it("un autre restaurant ne voit rien et ne peut rien ajouter chez nous", async () => {
+    expect((await as(U.livreurB1, 'select id from public.orders')).length).toBe(0);
+    expect((await as(U.patronB, 'select id from public.orders')).length).toBe(0);
+    expect(await denied(U.livreurB1, `insert into public.orders (restaurant_id, address) values ('${R.A}', 'pirate')`)).toBe(true);
+    expect(await denied(U.livreurB1, `update public.orders set note = 'x'`)).toBe(true);
+    await expect(as(null, 'select * from public.orders')).rejects.toThrow();
+  });
+  it("personne ne peut supprimer une adresse (même l'admin)", async () => {
+    for (const who of [U.livreurA1, U.patronA, U.admin]) {
+      expect(await denied(who, `delete from public.orders`)).toBe(true);
+    }
+    expect((await db.query('select id from public.orders')).rows.length).toBe(2);
+  });
+  it('un compte désactivé ne voit plus les adresses', async () => {
+    await db.query(`update public.profiles set active = false where id = $1`, [U.livreurA2]);
+    expect((await as(U.livreurA2, 'select id from public.orders')).length).toBe(0);
+    expect(await denied(U.livreurA2, `insert into public.orders (restaurant_id, address) values ('${R.A}', 'test')`)).toBe(true);
+    await db.query(`update public.profiles set active = true where id = $1`, [U.livreurA2]);
+  });
+});
+
+describe('Adresses : statuts', () => {
+  let o: Order;
+  beforeAll(async () => {
+    [o] = await ins(U.patronA);
+  });
+  it('Nouvelle → En cours : le livreur devient le livreur de l’adresse', async () => {
+    const [r] = await setStatus(U.livreurA1, o.id, 'en_cours');
+    expect(r.status).toBe('en_cours');
+    expect(r.driver_id).toBe(U.livreurA1);
+    expect(r.started_at).not.toBeNull();
+  });
+  it("un autre livreur ne peut ni la terminer, ni se l'approprier", async () => {
+    await expect(setStatus(U.livreurA2, o.id, 'livree')).rejects.toThrow(/autre livreur/);
+    await expect(setStatus(U.livreurA2, o.id, 'nouvelle')).rejects.toThrow(/autre livreur/);
+    const [r] = await as<Order>(U.livreurA2, `update public.orders set driver_id = $2 where id = $1 returning *`, [o.id, U.livreurA2]);
+    expect(r.driver_id).toBe(U.livreurA1); // ignoré
+  });
+  it('En cours → Livrée par le bon livreur : heure de livraison enregistrée', async () => {
+    const [r] = await setStatus(U.livreurA1, o.id, 'livree');
+    expect(r.status).toBe('livree');
+    expect(r.delivered_at).not.toBeNull();
+    expect(r.driver_id).toBe(U.livreurA1);
+  });
+  it("un livreur ne peut ni annuler ni réactiver", async () => {
+    await expect(setStatus(U.livreurA1, o.id, 'annulee')).rejects.toThrow(/patron/);
+    const [n] = await ins(U.patronA);
+    await setStatus(U.patronA, n.id, 'annulee');
+    await expect(setStatus(U.livreurA1, n.id, 'nouvelle')).rejects.toThrow(/patron/);
+  });
+  it('le patron annule puis réactive : tout est remis à zéro', async () => {
+    const [c] = await setStatus(U.patronA, o.id, 'annulee');
+    expect(c.cancelled_at).not.toBeNull();
+    const [r] = await setStatus(U.patronA, o.id, 'nouvelle');
+    expect(r).toMatchObject({ status: 'nouvelle', driver_id: null, started_at: null, delivered_at: null, cancelled_at: null });
+  });
+  it('le patron peut choisir un livreur de son restaurant, pas un autre', async () => {
+    const [r] = await as<Order>(U.patronA, `update public.orders set status = 'en_cours', driver_id = $2 where id = $1 returning *`, [o.id, U.livreurA2]);
+    expect(r.driver_id).toBe(U.livreurA2);
+    await expect(as(U.patronA, `update public.orders set driver_id = $2 where id = $1`, [o.id, U.livreurB1])).rejects.toThrow(/invalide/);
+    await expect(as(U.patronA, `update public.orders set driver_id = $2 where id = $1`, [o.id, U.patronA])).rejects.toThrow(/invalide/);
+    await expect(as(U.patronA, `update public.orders set status = 'livree', driver_id = null where id = $1`, [o.id])).rejects.toThrow(/livreur/);
+  });
+  it("le numéro, le jour et le restaurant ne changent jamais", async () => {
+    const [r] = await as<Order & { restaurant_id: string }>(U.patronA, `update public.orders set number = 99, work_date = '2000-01-01', restaurant_id = $2 where id = $1 returning *`, [o.id, R.B]);
+    expect(r.number).toBe(o.number);
+    expect(r.restaurant_id).toBe(R.A);
+  });
+});
+
+describe('Adresses : corrections du texte', () => {
+  it("un livreur ne peut pas modifier une adresse ajoutée par le patron", async () => {
+    const [o] = await ins(U.patronA);
+    await expect(as(U.livreurA1, `update public.orders set address = 'ailleurs' where id = $1`, [o.id])).rejects.toThrow(/patron/);
+  });
+  it('il peut corriger la sienne tant qu’elle est « Nouvelle », plus après', async () => {
+    const [o] = await ins(U.livreurA1);
+    const [r] = await as<Order>(U.livreurA1, `update public.orders set address = '14 rue des Lilas' where id = $1 returning *`, [o.id]);
+    expect(r.address).toBe('14 rue des Lilas');
+    await setStatus(U.livreurA1, o.id, 'en_cours');
+    await expect(as(U.livreurA1, `update public.orders set address = 'autre' where id = $1`, [o.id])).rejects.toThrow(/patron/);
+  });
+});
+
+describe('Équipe (my_team)', () => {
+  it('un livreur voit le nom et le numéro de ses collègues, sans taux horaire', async () => {
+    const rows = await as<{ id: string }>(U.livreurA1, 'select * from public.my_team()');
+    expect(ids(rows)).toEqual([U.livreurA1, U.livreurA2].sort());
+    expect(Object.keys(rows[0]).sort()).toEqual(['driver_number', 'full_name', 'id']);
+    expect(ids(await as<{ id: string }>(U.livreurB1, 'select * from public.my_team()'))).toEqual([U.livreurB1]);
+    await expect(as(null, 'select * from public.my_team()')).rejects.toThrow();
   });
 });
 
