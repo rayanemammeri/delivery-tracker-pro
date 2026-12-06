@@ -1,0 +1,35 @@
+{
+  "name": "documentaire-uber-eats",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Documentaire animé : le fonctionnement d'Uber Eats (Remotion + Three.js + H3)",
+  "scripts": {
+    "studio": "remotion studio index.ts",
+    "voice": "python3 scripts/generate_voice.py",
+    "timeline": "node scripts/build_timeline.mjs",
+    "audio": "python3 scripts/generate_audio.py",
+    "render:video": "node scripts/render.mjs",
+    "assemble": "bash scripts/assemble.sh",
+    "build": "npm run timeline && npm run audio && npm run render:video && npm run assemble"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.18.0",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@remotion/transitions": "^4.0.548",
+    "@types/topojson-client": "^3.1.5",
+    "h3-js": "4.5.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548",
+    "three": "0.170.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.20",
+    "@types/three": "0.170.0",
+    "typescript": "5.6.3"
+  }
+}

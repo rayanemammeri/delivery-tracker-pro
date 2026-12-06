@@ -1,0 +1,101 @@
+{
+  "voice": {
+    "engine": "supertonic-3 (sherpa-onnx, local)",
+    "speakerId": 8,
+    "speed": 0.92,
+    "numSteps": 16
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Le client passe commande",
+      "sentences": [
+        "Tout commence lorsqu’un client ouvre Uber Eats et passe une commande.",
+        "Mais derrière ce simple geste se déclenche un système technologique complexe qui va coordonner plusieurs acteurs en temps réel."
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Le système reçoit la commande",
+      "sentences": [
+        "Une fois la commande validée, les serveurs d’Uber reçoivent les informations nécessaires.",
+        "Le système doit maintenant organiser la préparation du repas et trouver un livreur disponible."
+      ],
+      "tts": {
+        "0": "Une fois la commande validée, les serveurs d' Uber reçoivent les informations nécessaires."
+      }
+    },
+    {
+      "id": "s03",
+      "title": "La ville découpée en zones géographiques",
+      "sentences": [
+        "Pour analyser l’espace géographique, Uber utilise notamment une technologie appelée H3.",
+        "Elle permet de diviser la surface terrestre en cellules hexagonales.",
+        "Chaque cellule possède un identifiant unique.",
+        "Cette organisation facilite l’analyse de la proximité géographique et la gestion des données de localisation."
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "Recherche du meilleur livreur",
+      "sentences": [
+        "L’algorithme analyse les possibilités.",
+        "Il ne regarde pas uniquement qui est le plus proche.",
+        "Il peut également prendre en compte la disponibilité des livreurs, le temps estimé pour rejoindre le restaurant et l’efficacité globale du trajet."
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "Le livreur reçoit la proposition",
+      "sentences": [
+        "Lorsqu’un livreur est sélectionné, une proposition apparaît sur son téléphone.",
+        "Il peut alors accepter ou refuser la livraison.",
+        "Une fois acceptée, la mission lui est attribuée."
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "Préparation du repas",
+      "sentences": [
+        "Pendant ce temps, le restaurant reçoit la commande et commence sa préparation.",
+        "L’objectif est de coordonner le temps de préparation avec l’arrivée du livreur."
+      ]
+    },
+    {
+      "id": "s07",
+      "title": "Le livreur rejoint le restaurant",
+      "sentences": [
+        "Le livreur se dirige maintenant vers le restaurant.",
+        "L’application lui fournit un itinéraire et actualise les informations nécessaires à son déplacement."
+      ]
+    },
+    {
+      "id": "s08",
+      "title": "Récupération de la commande",
+      "sentences": [
+        "Une fois sur place, le livreur récupère la commande.",
+        "Le système actualise son statut et peut désormais suivre la progression de la livraison."
+      ]
+    },
+    {
+      "id": "s09",
+      "title": "Livraison au client",
+      "sentences": [
+        "Le livreur prend ensuite la route vers le client.",
+        "Grâce aux informations de localisation et à la navigation, le système peut estimer sa progression jusqu’à la destination finale."
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "La livraison est terminée",
+      "sentences": [
+        "Et voilà.",
+        "En quelques minutes, une simple commande a mobilisé un réseau de serveurs, des données géographiques, des algorithmes, un restaurant et un livreur.",
+        "C’est cette coordination technologique qui permet à Uber Eats de fonctionner à grande échelle."
+      ],
+      "tts": {
+        "2": "C'est cette coordination technologique qui permet à Uber Eats, de fonctionner à grande échelle."
+      }
+    }
+  ]
+}

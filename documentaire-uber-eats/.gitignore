@@ -1,0 +1,8 @@
+node_modules
+models/
+out/
+renders/*.mp4
+renders/frames/
+out/
+*.log
+renders/parts/
