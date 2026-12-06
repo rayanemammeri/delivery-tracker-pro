@@ -1,14 +1,14 @@
 {
- "speakerId": 8,
+ "engine": "ElevenLabs eleven_multilingual_v2 — voix George",
  "sampleRate": 44100,
  "scenes": {
   "s01": {
-   "duration": 12.803,
+   "duration": 10.958,
    "sentences": [
     {
      "text": "Tout commence lorsqu’un client ouvre Uber Eats et passe une commande.",
      "start": 0.0,
-     "end": 3.869,
+     "end": 3.626,
      "sim": 1.0,
      "asr": "Tout commence lorsqu'un client ouvre Uber Eats et passe une commande.",
      "words": [
@@ -30,1563 +30,1563 @@
       {
        "w": "'un",
        "s": 0.76,
-       "e": 1.1
+       "e": 1.0
       },
       {
        "w": "client",
-       "s": 1.1,
-       "e": 1.34
+       "s": 1.0,
+       "e": 1.28
       },
       {
        "w": "ouvre",
-       "s": 1.34,
-       "e": 1.8
+       "s": 1.28,
+       "e": 1.76
       },
       {
        "w": "Uber",
-       "s": 1.8,
-       "e": 2.02
+       "s": 1.76,
+       "e": 2.04
       },
       {
        "w": "Eats",
-       "s": 2.02,
-       "e": 2.4
+       "s": 2.04,
+       "e": 2.5
       },
       {
        "w": "et",
-       "s": 2.4,
+       "s": 2.5,
        "e": 2.66
       },
       {
        "w": "passe",
        "s": 2.66,
-       "e": 2.94
+       "e": 2.84
       },
       {
        "w": "une",
-       "s": 2.94,
-       "e": 3.1
+       "s": 2.84,
+       "e": 3.02
       },
       {
        "w": "commande.",
-       "s": 3.1,
-       "e": 3.68
+       "s": 3.02,
+       "e": 3.5
       }
      ]
     },
     {
      "text": "Mais derrière ce simple geste se déclenche un système technologique complexe qui va coordonner plusieurs acteurs en temps réel.",
-     "start": 4.469,
-     "end": 12.803,
+     "start": 4.226,
+     "end": 10.958,
      "sim": 1.0,
      "asr": "Mais derrière ce simple geste se déclenche un système technologique complexe qui va coordonner plusieurs acteurs en temps réel.",
      "words": [
       {
        "w": "Mais",
-       "s": 4.469,
-       "e": 4.689
+       "s": 4.226,
+       "e": 4.366
       },
       {
        "w": "derrière",
-       "s": 4.689,
-       "e": 4.969
+       "s": 4.366,
+       "e": 4.586
       },
       {
        "w": "ce",
-       "s": 4.969,
-       "e": 5.329
+       "s": 4.586,
+       "e": 4.886
       },
       {
        "w": "simple",
-       "s": 5.329,
-       "e": 5.709
+       "s": 4.886,
+       "e": 5.166
       },
       {
        "w": "geste",
-       "s": 5.709,
-       "e": 6.349
+       "s": 5.166,
+       "e": 5.766
       },
       {
        "w": "se",
-       "s": 6.349,
-       "e": 6.449
+       "s": 5.766,
+       "e": 5.846
       },
       {
        "w": "déclenche",
-       "s": 6.449,
-       "e": 7.089
+       "s": 5.846,
+       "e": 6.306
       },
       {
        "w": "un",
-       "s": 7.089,
-       "e": 7.209
+       "s": 6.306,
+       "e": 6.446
       },
       {
        "w": "système",
-       "s": 7.209,
-       "e": 7.629
+       "s": 6.446,
+       "e": 6.766
       },
       {
        "w": "technologique",
-       "s": 7.629,
-       "e": 8.569
+       "s": 6.766,
+       "e": 7.506
       },
       {
        "w": "complexe",
-       "s": 8.569,
-       "e": 9.569
+       "s": 7.506,
+       "e": 8.386
       },
       {
        "w": "qui",
-       "s": 9.569,
-       "e": 9.709
+       "s": 8.386,
+       "e": 8.506
       },
       {
        "w": "va",
-       "s": 9.709,
-       "e": 9.889
+       "s": 8.506,
+       "e": 8.626
       },
       {
        "w": "coordonner",
-       "s": 9.889,
-       "e": 10.509
+       "s": 8.626,
+       "e": 9.126
       },
       {
        "w": "plusieurs",
-       "s": 10.509,
-       "e": 10.889
+       "s": 9.126,
+       "e": 9.406
       },
       {
        "w": "acteurs",
-       "s": 10.889,
-       "e": 11.609
+       "s": 9.406,
+       "e": 10.026
       },
       {
        "w": "en",
-       "s": 11.609,
-       "e": 11.949
+       "s": 10.026,
+       "e": 10.206
       },
       {
        "w": "temps",
-       "s": 11.949,
-       "e": 12.109
+       "s": 10.206,
+       "e": 10.346
       },
       {
        "w": "réel.",
-       "s": 12.109,
-       "e": 12.569
+       "s": 10.346,
+       "e": 10.806
       }
      ]
     }
    ]
   },
   "s02": {
-   "duration": 12.565,
+   "duration": 11.174,
    "sentences": [
     {
      "text": "Une fois la commande validée, les serveurs d’Uber reçoivent les informations nécessaires.",
      "start": 0.0,
-     "end": 5.704,
-     "sim": 1.0,
-     "asr": "Une fois la commande validée, les serveurs d'UBER reçoivent les informations nécessaires.",
+     "end": 5.016,
+     "sim": 0.88,
+     "asr": "Une fois la commande validée, les serveurs du beurre reçoivent les informations nécessaires.",
      "words": [
       {
        "w": "Une",
        "s": 0.0,
-       "e": 0.28
+       "e": 0.14
       },
       {
        "w": "fois",
-       "s": 0.28,
-       "e": 0.5
+       "s": 0.14,
+       "e": 0.32
       },
       {
        "w": "la",
-       "s": 0.5,
-       "e": 0.66
+       "s": 0.32,
+       "e": 0.44
       },
       {
        "w": "commande",
-       "s": 0.66,
-       "e": 1.1
+       "s": 0.44,
+       "e": 0.8
       },
       {
        "w": "validée,",
-       "s": 1.1,
-       "e": 1.64
+       "s": 0.8,
+       "e": 1.24
       },
       {
        "w": "les",
-       "s": 1.96,
-       "e": 2.08
+       "s": 1.58,
+       "e": 1.66
       },
       {
        "w": "serveurs",
-       "s": 2.08,
-       "e": 2.58
+       "s": 1.66,
+       "e": 2.04
       },
       {
-       "w": "d",
-       "s": 2.58,
-       "e": 2.72
+       "w": "du",
+       "s": 2.04,
+       "e": 2.14
       },
       {
-       "w": "'UBER",
-       "s": 2.72,
-       "e": 3.08
+       "w": "beurre",
+       "s": 2.14,
+       "e": 2.52
       },
       {
        "w": "reçoivent",
-       "s": 3.08,
-       "e": 3.86
+       "s": 2.52,
+       "e": 2.94
       },
       {
        "w": "les",
-       "s": 3.86,
-       "e": 4.0
+       "s": 2.94,
+       "e": 3.1
       },
       {
        "w": "informations",
-       "s": 4.0,
-       "e": 4.46
+       "s": 3.1,
+       "e": 3.5
       },
       {
        "w": "nécessaires.",
-       "s": 4.46,
-       "e": 5.42
+       "s": 3.5,
+       "e": 4.42
       }
      ]
     },
     {
      "text": "Le système doit maintenant organiser la préparation du repas et trouver un livreur disponible.",
-     "start": 6.304,
-     "end": 12.565,
+     "start": 5.616,
+     "end": 11.174,
      "sim": 1.0,
      "asr": "Le système doit maintenant organiser la préparation du repas et trouver un livreur disponible.",
      "words": [
       {
        "w": "Le",
-       "s": 6.304,
-       "e": 6.484
+       "s": 5.616,
+       "e": 5.776
       },
       {
        "w": "système",
-       "s": 6.484,
-       "e": 7.024
+       "s": 5.776,
+       "e": 6.136
       },
       {
        "w": "doit",
-       "s": 7.024,
-       "e": 7.444
+       "s": 6.136,
+       "e": 6.456
       },
       {
        "w": "maintenant",
-       "s": 7.444,
-       "e": 7.864
+       "s": 6.456,
+       "e": 6.816
       },
       {
        "w": "organiser",
-       "s": 7.864,
-       "e": 8.604
+       "s": 6.816,
+       "e": 7.456
       },
       {
        "w": "la",
-       "s": 8.604,
-       "e": 8.784
+       "s": 7.456,
+       "e": 7.596
       },
       {
        "w": "préparation",
-       "s": 8.784,
-       "e": 9.624
+       "s": 7.596,
+       "e": 8.256
       },
       {
        "w": "du",
-       "s": 9.624,
-       "e": 9.764
+       "s": 8.256,
+       "e": 8.416
       },
       {
        "w": "repas",
-       "s": 9.764,
-       "e": 10.284
+       "s": 8.416,
+       "e": 8.836
       },
       {
        "w": "et",
-       "s": 10.284,
-       "e": 10.544
+       "s": 8.836,
+       "e": 9.396
       },
       {
        "w": "trouver",
-       "s": 10.544,
-       "e": 10.844
+       "s": 9.396,
+       "e": 9.636
       },
       {
        "w": "un",
-       "s": 10.844,
-       "e": 11.144
+       "s": 9.636,
+       "e": 9.856
       },
       {
        "w": "livreur",
-       "s": 11.144,
-       "e": 11.604
+       "s": 9.856,
+       "e": 10.276
       },
       {
        "w": "disponible.",
-       "s": 11.604,
-       "e": 12.284
+       "s": 10.276,
+       "e": 10.956
       }
      ]
     }
    ]
   },
   "s03": {
-   "duration": 21.353,
+   "duration": 19.747,
    "sentences": [
     {
      "text": "Pour analyser l’espace géographique, Uber utilise notamment une technologie appelée H3.",
      "start": 0.0,
-     "end": 5.82,
-     "sim": 1.0,
-     "asr": "Pour analyser l'espace géographique, Uber utilise notamment une technologie appelée H3.",
+     "end": 5.356,
+     "sim": 0.909,
+     "asr": "Pour analyser l'espace géographique, Hubert utilise notamment une technologie appelée H3.",
      "words": [
       {
        "w": "Pour",
        "s": 0.0,
-       "e": 0.24
+       "e": 0.14
       },
       {
        "w": "analyser",
-       "s": 0.24,
-       "e": 0.86
+       "s": 0.14,
+       "e": 0.66
       },
       {
        "w": "l",
-       "s": 0.86,
-       "e": 0.98
+       "s": 0.66,
+       "e": 0.74
       },
       {
        "w": "'espace",
-       "s": 0.98,
-       "e": 1.18
+       "s": 0.74,
+       "e": 0.92
       },
       {
        "w": "géographique,",
-       "s": 1.18,
-       "e": 2.22
+       "s": 0.92,
+       "e": 1.84
       },
       {
-       "w": "Uber",
-       "s": 2.36,
-       "e": 2.6
+       "w": "Hubert",
+       "s": 2.02,
+       "e": 2.46
       },
       {
        "w": "utilise",
-       "s": 2.6,
-       "e": 3.12
+       "s": 2.46,
+       "e": 2.84
       },
       {
        "w": "notamment",
-       "s": 3.12,
-       "e": 3.6
+       "s": 2.84,
+       "e": 3.26
       },
       {
        "w": "une",
-       "s": 3.6,
-       "e": 3.86
+       "s": 3.26,
+       "e": 3.48
       },
       {
        "w": "technologie",
-       "s": 3.86,
-       "e": 4.62
+       "s": 3.48,
+       "e": 4.12
       },
       {
        "w": "appelée",
-       "s": 4.62,
-       "e": 5.08
+       "s": 4.12,
+       "e": 4.6
       },
       {
        "w": "H3.",
-       "s": 5.08,
-       "e": 5.52
+       "s": 4.6,
+       "e": 5.1
       }
      ]
     },
     {
      "text": "Elle permet de diviser la surface terrestre en cellules hexagonales.",
-     "start": 6.42,
-     "end": 10.742,
-     "sim": 1.0,
-     "asr": "elle permet de diviser la surface terrestre en cellules hexagonales.",
+     "start": 5.956,
+     "end": 10.245,
+     "sim": 0.8,
+     "asr": "Elle permet de diviser la surface terrestre en cellule hexagonale.",
      "words": [
       {
-       "w": "elle",
-       "s": 6.42,
-       "e": 6.58
+       "w": "Elle",
+       "s": 5.956,
+       "e": 6.116
       },
       {
        "w": "permet",
-       "s": 6.58,
-       "e": 6.92
+       "s": 6.116,
+       "e": 6.376
       },
       {
        "w": "de",
-       "s": 6.92,
-       "e": 7.14
+       "s": 6.376,
+       "e": 6.556
       },
       {
        "w": "diviser",
-       "s": 7.14,
-       "e": 7.72
+       "s": 6.556,
+       "e": 6.956
       },
       {
        "w": "la",
-       "s": 7.72,
-       "e": 7.88
+       "s": 6.956,
+       "e": 7.076
       },
       {
        "w": "surface",
-       "s": 7.88,
-       "e": 8.26
+       "s": 7.076,
+       "e": 7.336
       },
       {
        "w": "terrestre",
-       "s": 8.26,
-       "e": 9.08
+       "s": 7.336,
+       "e": 8.076
       },
       {
        "w": "en",
-       "s": 9.08,
-       "e": 9.2
+       "s": 8.076,
+       "e": 8.216
       },
       {
-       "w": "cellules",
-       "s": 9.2,
-       "e": 9.7
+       "w": "cellule",
+       "s": 8.216,
+       "e": 8.676
       },
       {
-       "w": "hexagonales.",
-       "s": 9.7,
-       "e": 10.48
+       "w": "hexagonale.",
+       "s": 8.676,
+       "e": 9.436
       }
      ]
     },
     {
      "text": "Chaque cellule possède un identifiant unique.",
-     "start": 11.342,
-     "end": 13.731,
+     "start": 10.845,
+     "end": 13.35,
      "sim": 1.0,
      "asr": "Chaque cellule possède un identifiant unique.",
      "words": [
       {
        "w": "Chaque",
-       "s": 11.342,
-       "e": 11.662
+       "s": 10.845,
+       "e": 11.165
       },
       {
        "w": "cellule",
-       "s": 11.662,
-       "e": 11.982
+       "s": 11.165,
+       "e": 11.545
       },
       {
        "w": "possède",
-       "s": 11.982,
-       "e": 12.442
+       "s": 11.545,
+       "e": 11.965
       },
       {
        "w": "un",
-       "s": 12.442,
-       "e": 12.522
+       "s": 11.965,
+       "e": 12.065
       },
       {
        "w": "identifiant",
-       "s": 12.522,
-       "e": 13.142
+       "s": 12.065,
+       "e": 12.705
       },
       {
        "w": "unique.",
-       "s": 13.142,
-       "e": 13.402
+       "s": 12.705,
+       "e": 13.005
       }
      ]
     },
     {
      "text": "Cette organisation facilite l’analyse de la proximité géographique et la gestion des données de localisation.",
-     "start": 14.331,
-     "end": 21.353,
+     "start": 13.95,
+     "end": 19.747,
      "sim": 1.0,
      "asr": "Cette organisation facilite l'analyse de la proximité géographique et la gestion des données de localisation.",
      "words": [
       {
        "w": "Cette",
-       "s": 14.331,
-       "e": 14.611
+       "s": 13.95,
+       "e": 14.13
       },
       {
        "w": "organisation",
-       "s": 14.611,
-       "e": 15.231
+       "s": 14.13,
+       "e": 14.67
       },
       {
        "w": "facilite",
-       "s": 15.231,
-       "e": 16.111
+       "s": 14.67,
+       "e": 15.37
       },
       {
        "w": "l",
-       "s": 16.111,
-       "e": 16.251
+       "s": 15.37,
+       "e": 15.47
       },
       {
        "w": "'analyse",
-       "s": 16.251,
-       "e": 16.771
+       "s": 15.47,
+       "e": 15.85
       },
       {
        "w": "de",
-       "s": 16.771,
-       "e": 16.911
+       "s": 15.85,
+       "e": 15.95
       },
       {
        "w": "la",
-       "s": 16.911,
-       "e": 17.031
+       "s": 15.95,
+       "e": 16.05
       },
       {
        "w": "proximité",
-       "s": 17.031,
-       "e": 17.791
+       "s": 16.05,
+       "e": 16.63
       },
       {
        "w": "géographique",
-       "s": 17.791,
-       "e": 18.771
+       "s": 16.63,
+       "e": 17.43
       },
       {
        "w": "et",
-       "s": 18.771,
-       "e": 19.011
+       "s": 17.43,
+       "e": 17.77
       },
       {
        "w": "la",
-       "s": 19.011,
-       "e": 19.131
+       "s": 17.77,
+       "e": 17.89
       },
       {
        "w": "gestion",
-       "s": 19.131,
-       "e": 19.611
+       "s": 17.89,
+       "e": 18.31
       },
       {
        "w": "des",
-       "s": 19.611,
-       "e": 19.751
+       "s": 18.31,
+       "e": 18.43
       },
       {
        "w": "données",
-       "s": 19.751,
-       "e": 20.051
+       "s": 18.43,
+       "e": 18.67
       },
       {
        "w": "de",
-       "s": 20.051,
-       "e": 20.271
+       "s": 18.67,
+       "e": 18.81
       },
       {
        "w": "localisation.",
-       "s": 20.271,
-       "e": 21.051
+       "s": 18.81,
+       "e": 19.49
       }
      ]
     }
    ]
   },
   "s04": {
-   "duration": 15.873,
+   "duration": 13.674,
    "sentences": [
     {
      "text": "L’algorithme analyse les possibilités.",
      "start": 0.0,
-     "end": 2.203,
+     "end": 2.146,
      "sim": 1.0,
      "asr": "L'algorithme analyse les possibilités.",
      "words": [
       {
        "w": "L",
        "s": 0.0,
-       "e": 0.2
+       "e": 0.12
       },
       {
        "w": "'algorithme",
-       "s": 0.2,
-       "e": 0.7
+       "s": 0.12,
+       "e": 0.68
       },
       {
        "w": "analyse",
-       "s": 0.7,
-       "e": 1.02
+       "s": 0.68,
+       "e": 1.06
       },
       {
        "w": "les",
-       "s": 1.02,
-       "e": 1.22
+       "s": 1.06,
+       "e": 1.26
       },
       {
        "w": "possibilités.",
-       "s": 1.22,
-       "e": 1.9
+       "s": 1.26,
+       "e": 1.96
       }
      ]
     },
     {
      "text": "Il ne regarde pas uniquement qui est le plus proche.",
-     "start": 2.803,
-     "end": 5.814,
+     "start": 2.746,
+     "end": 5.153,
      "sim": 1.0,
-     "asr": "il ne regarde pas uniquement qui est le plus proche.",
+     "asr": "Il ne regarde pas uniquement qui est le plus proche.",
      "words": [
       {
-       "w": "il",
-       "s": 2.803,
-       "e": 3.023
+       "w": "Il",
+       "s": 2.746,
+       "e": 2.866
       },
       {
        "w": "ne",
-       "s": 3.023,
-       "e": 3.183
+       "s": 2.866,
+       "e": 2.966
       },
       {
        "w": "regarde",
-       "s": 3.183,
-       "e": 3.563
+       "s": 2.966,
+       "e": 3.206
       },
       {
        "w": "pas",
-       "s": 3.563,
-       "e": 3.863
+       "s": 3.206,
+       "e": 3.486
       },
       {
        "w": "uniquement",
-       "s": 3.863,
-       "e": 4.483
+       "s": 3.486,
+       "e": 3.986
       },
       {
        "w": "qui",
-       "s": 4.483,
-       "e": 4.663
+       "s": 3.986,
+       "e": 4.206
       },
       {
        "w": "est",
-       "s": 4.663,
-       "e": 4.743
+       "s": 4.206,
+       "e": 4.326
       },
       {
        "w": "le",
-       "s": 4.743,
-       "e": 4.843
+       "s": 4.326,
+       "e": 4.446
       },
       {
        "w": "plus",
-       "s": 4.843,
-       "e": 5.063
+       "s": 4.446,
+       "e": 4.606
       },
       {
        "w": "proche.",
-       "s": 5.063,
-       "e": 5.523
+       "s": 4.606,
+       "e": 5.006
       }
      ]
     },
     {
      "text": "Il peut également prendre en compte la disponibilité des livreurs, le temps estimé pour rejoindre le restaurant et l’efficacité globale du trajet.",
-     "start": 6.414,
-     "end": 15.873,
+     "start": 5.753,
+     "end": 13.674,
      "sim": 1.0,
      "asr": "Il peut également prendre en compte la disponibilité des livreurs, le temps estimé pour rejoindre le restaurant et l'efficacité globale du trajet.",
      "words": [
       {
        "w": "Il",
-       "s": 6.414,
-       "e": 6.574
+       "s": 5.753,
+       "e": 5.913
       },
       {
        "w": "peut",
-       "s": 6.574,
-       "e": 6.774
+       "s": 5.913,
+       "e": 6.073
       },
       {
        "w": "également",
-       "s": 6.774,
-       "e": 7.134
+       "s": 6.073,
+       "e": 6.353
       },
       {
        "w": "prendre",
-       "s": 7.134,
-       "e": 7.594
+       "s": 6.353,
+       "e": 6.733
       },
       {
        "w": "en",
-       "s": 7.594,
-       "e": 7.834
+       "s": 6.733,
+       "e": 6.953
       },
       {
        "w": "compte",
-       "s": 7.834,
-       "e": 8.154
+       "s": 6.953,
+       "e": 7.233
       },
       {
        "w": "la",
-       "s": 8.154,
-       "e": 8.334
+       "s": 7.233,
+       "e": 7.373
       },
       {
        "w": "disponibilité",
-       "s": 8.334,
-       "e": 9.294
+       "s": 7.373,
+       "e": 8.153
       },
       {
        "w": "des",
-       "s": 9.294,
-       "e": 9.574
+       "s": 8.153,
+       "e": 8.253
       },
       {
        "w": "livreurs,",
-       "s": 9.574,
-       "e": 10.334
+       "s": 8.253,
+       "e": 8.773
       },
       {
        "w": "le",
-       "s": 10.694,
-       "e": 10.954
+       "s": 9.013,
+       "e": 9.273
       },
       {
        "w": "temps",
-       "s": 10.954,
-       "e": 11.194
+       "s": 9.273,
+       "e": 9.493
       },
       {
        "w": "estimé",
-       "s": 11.194,
-       "e": 11.774
+       "s": 9.493,
+       "e": 10.093
       },
       {
        "w": "pour",
-       "s": 11.774,
-       "e": 11.994
+       "s": 10.093,
+       "e": 10.273
       },
       {
        "w": "rejoindre",
-       "s": 11.994,
-       "e": 12.634
+       "s": 10.273,
+       "e": 10.753
       },
       {
        "w": "le",
-       "s": 12.634,
-       "e": 12.794
+       "s": 10.753,
+       "e": 10.893
       },
       {
        "w": "restaurant",
-       "s": 12.794,
-       "e": 13.334
+       "s": 10.893,
+       "e": 11.353
       },
       {
        "w": "et",
-       "s": 13.334,
-       "e": 13.674
+       "s": 11.353,
+       "e": 11.813
       },
       {
        "w": "l",
-       "s": 13.674,
-       "e": 13.794
+       "s": 11.813,
+       "e": 11.913
       },
       {
        "w": "'efficacité",
-       "s": 13.794,
-       "e": 14.514
+       "s": 11.913,
+       "e": 12.473
       },
       {
        "w": "globale",
-       "s": 14.514,
-       "e": 15.074
+       "s": 12.473,
+       "e": 12.913
       },
       {
        "w": "du",
-       "s": 15.074,
-       "e": 15.194
+       "s": 12.913,
+       "e": 13.053
       },
       {
        "w": "trajet.",
-       "s": 15.194,
-       "e": 15.614
+       "s": 13.053,
+       "e": 13.453
       }
      ]
     }
    ]
   },
   "s05": {
-   "duration": 12.083,
+   "duration": 11.079,
    "sentences": [
     {
      "text": "Lorsqu’un livreur est sélectionné, une proposition apparaît sur son téléphone.",
      "start": 0.0,
-     "end": 5.135,
+     "end": 4.358,
      "sim": 1.0,
      "asr": "Lorsqu'un livreur est sélectionné, une proposition apparaît sur son téléphone.",
      "words": [
       {
        "w": "Lorsqu",
        "s": 0.0,
-       "e": 0.46
+       "e": 0.38
       },
       {
        "w": "'un",
-       "s": 0.46,
-       "e": 0.56
+       "s": 0.38,
+       "e": 0.46
       },
       {
        "w": "livreur",
-       "s": 0.56,
-       "e": 1.18
+       "s": 0.46,
+       "e": 0.88
       },
       {
        "w": "est",
-       "s": 1.18,
-       "e": 1.32
+       "s": 0.88,
+       "e": 1.0
       },
       {
        "w": "sélectionné,",
-       "s": 1.32,
-       "e": 2.1
+       "s": 1.0,
+       "e": 1.7
       },
       {
        "w": "une",
-       "s": 2.42,
-       "e": 2.52
+       "s": 2.04,
+       "e": 2.16
       },
       {
        "w": "proposition",
-       "s": 2.52,
-       "e": 2.98
+       "s": 2.16,
+       "e": 2.54
       },
       {
        "w": "apparaît",
-       "s": 2.98,
-       "e": 3.86
+       "s": 2.54,
+       "e": 3.32
       },
       {
        "w": "sur",
-       "s": 3.86,
-       "e": 3.96
+       "s": 3.32,
+       "e": 3.44
       },
       {
        "w": "son",
-       "s": 3.96,
-       "e": 4.14
+       "s": 3.44,
+       "e": 3.6
       },
       {
        "w": "téléphone.",
-       "s": 4.14,
-       "e": 4.6
+       "s": 3.6,
+       "e": 3.92
       }
      ]
     },
     {
      "text": "Il peut alors accepter ou refuser la livraison.",
-     "start": 5.735,
-     "end": 8.49,
+     "start": 4.958,
+     "end": 7.695,
      "sim": 1.0,
-     "asr": "il peut alors accepter ou refuser la livraison.",
+     "asr": "Il peut alors accepter ou refuser la livraison.",
      "words": [
       {
-       "w": "il",
-       "s": 5.735,
-       "e": 5.915
+       "w": "Il",
+       "s": 4.958,
+       "e": 5.098
       },
       {
        "w": "peut",
-       "s": 5.915,
-       "e": 6.075
+       "s": 5.098,
+       "e": 5.298
       },
       {
        "w": "alors",
-       "s": 6.075,
-       "e": 6.295
+       "s": 5.298,
+       "e": 5.518
       },
       {
        "w": "accepter",
-       "s": 6.295,
-       "e": 6.955
+       "s": 5.518,
+       "e": 6.218
       },
       {
        "w": "ou",
-       "s": 6.955,
-       "e": 7.195
+       "s": 6.218,
+       "e": 6.438
       },
       {
        "w": "refuser",
-       "s": 7.195,
-       "e": 7.655
+       "s": 6.438,
+       "e": 6.878
       },
       {
        "w": "la",
-       "s": 7.655,
-       "e": 7.815
+       "s": 6.878,
+       "e": 6.998
       },
       {
        "w": "livraison.",
-       "s": 7.815,
-       "e": 8.315
+       "s": 6.998,
+       "e": 7.458
       }
      ]
     },
     {
      "text": "Une fois acceptée, la mission lui est attribuée.",
-     "start": 9.09,
-     "end": 12.083,
+     "start": 8.295,
+     "end": 11.079,
      "sim": 0.875,
      "asr": "Une fois accepté, la mission lui est attribuée.",
      "words": [
       {
        "w": "Une",
-       "s": 9.09,
-       "e": 9.27
+       "s": 8.295,
+       "e": 8.455
       },
       {
        "w": "fois",
-       "s": 9.27,
-       "e": 9.45
+       "s": 8.455,
+       "e": 8.635
       },
       {
        "w": "accepté,",
-       "s": 9.45,
-       "e": 10.11
+       "s": 8.635,
+       "e": 9.255
       },
       {
        "w": "la",
-       "s": 10.41,
-       "e": 10.53
+       "s": 9.595,
+       "e": 9.735
       },
       {
        "w": "mission",
-       "s": 10.53,
-       "e": 10.85
+       "s": 9.735,
+       "e": 10.015
       },
       {
        "w": "lui",
-       "s": 10.85,
-       "e": 11.09
+       "s": 10.015,
+       "e": 10.235
       },
       {
        "w": "est",
-       "s": 11.09,
-       "e": 11.27
+       "s": 10.235,
+       "e": 10.375
       },
       {
        "w": "attribuée.",
-       "s": 11.27,
-       "e": 11.83
+       "s": 10.375,
+       "e": 10.935
       }
      ]
     }
    ]
   },
   "s06": {
-   "duration": 10.301,
+   "duration": 9.49,
    "sentences": [
     {
      "text": "Pendant ce temps, le restaurant reçoit la commande et commence sa préparation.",
      "start": 0.0,
-     "end": 5.118,
+     "end": 4.736,
      "sim": 1.0,
      "asr": "Pendant ce temps, le restaurant reçoit la commande et commence sa préparation.",
      "words": [
       {
        "w": "Pendant",
        "s": 0.0,
-       "e": 0.5
+       "e": 0.3
       },
       {
        "w": "ce",
-       "s": 0.5,
-       "e": 0.62
+       "s": 0.3,
+       "e": 0.42
       },
       {
        "w": "temps,",
-       "s": 0.62,
-       "e": 0.94
+       "s": 0.42,
+       "e": 0.64
       },
       {
        "w": "le",
-       "s": 1.36,
-       "e": 1.5
+       "s": 1.0,
+       "e": 1.1
       },
       {
        "w": "restaurant",
-       "s": 1.5,
-       "e": 1.96
+       "s": 1.1,
+       "e": 1.54
       },
       {
        "w": "reçoit",
-       "s": 1.96,
-       "e": 2.54
+       "s": 1.54,
+       "e": 1.98
       },
       {
        "w": "la",
-       "s": 2.54,
-       "e": 2.62
+       "s": 1.98,
+       "e": 2.08
       },
       {
        "w": "commande",
-       "s": 2.62,
-       "e": 3.34
+       "s": 2.08,
+       "e": 2.6
       },
       {
        "w": "et",
-       "s": 3.34,
-       "e": 3.44
+       "s": 2.6,
+       "e": 2.7
       },
       {
        "w": "commence",
-       "s": 3.44,
-       "e": 3.8
+       "s": 2.7,
+       "e": 2.96
       },
       {
        "w": "sa",
-       "s": 3.8,
-       "e": 4.12
+       "s": 2.96,
+       "e": 3.2
       },
       {
        "w": "préparation.",
-       "s": 4.12,
-       "e": 4.84
+       "s": 3.2,
+       "e": 3.84
       }
      ]
     },
     {
      "text": "L’objectif est de coordonner le temps de préparation avec l’arrivée du livreur.",
-     "start": 5.718,
-     "end": 10.301,
+     "start": 5.336,
+     "end": 9.49,
      "sim": 1.0,
      "asr": "L'objectif est de coordonner le temps de préparation avec l'arrivée du livreur.",
      "words": [
       {
        "w": "L",
-       "s": 5.718,
-       "e": 5.878
+       "s": 5.336,
+       "e": 5.456
       },
       {
        "w": "'objectif",
-       "s": 5.878,
-       "e": 6.518
+       "s": 5.456,
+       "e": 5.996
       },
       {
        "w": "est",
-       "s": 6.518,
-       "e": 6.618
+       "s": 5.996,
+       "e": 6.096
       },
       {
        "w": "de",
-       "s": 6.618,
-       "e": 6.738
+       "s": 6.096,
+       "e": 6.196
       },
       {
        "w": "coordonner",
-       "s": 6.738,
-       "e": 7.258
+       "s": 6.196,
+       "e": 6.696
       },
       {
        "w": "le",
-       "s": 7.258,
-       "e": 7.398
+       "s": 6.696,
+       "e": 6.816
       },
       {
        "w": "temps",
-       "s": 7.398,
-       "e": 7.638
+       "s": 6.816,
+       "e": 6.996
       },
       {
        "w": "de",
-       "s": 7.638,
-       "e": 7.778
+       "s": 6.996,
+       "e": 7.116
       },
       {
        "w": "préparation",
-       "s": 7.778,
-       "e": 8.538
+       "s": 7.116,
+       "e": 7.836
       },
       {
        "w": "avec",
-       "s": 8.538,
-       "e": 8.858
+       "s": 7.836,
+       "e": 8.236
       },
       {
        "w": "l",
-       "s": 8.858,
-       "e": 9.098
+       "s": 8.236,
+       "e": 8.416
       },
       {
        "w": "'arrivée",
-       "s": 9.098,
-       "e": 9.438
+       "s": 8.416,
+       "e": 8.716
       },
       {
        "w": "du",
-       "s": 9.438,
-       "e": 9.538
+       "s": 8.716,
+       "e": 8.836
       },
       {
        "w": "livreur.",
-       "s": 9.538,
-       "e": 10.098
+       "s": 8.836,
+       "e": 9.296
       }
      ]
     }
    ]
   },
   "s07": {
-   "duration": 10.4,
+   "duration": 8.414,
    "sentences": [
     {
      "text": "Le livreur se dirige maintenant vers le restaurant.",
      "start": 0.0,
-     "end": 3.109,
+     "end": 2.569,
      "sim": 1.0,
      "asr": "Le livreur se dirige maintenant vers le restaurant.",
      "words": [
       {
        "w": "Le",
        "s": 0.0,
-       "e": 0.2
+       "e": 0.12
       },
       {
        "w": "livreur",
-       "s": 0.2,
-       "e": 0.74
+       "s": 0.12,
+       "e": 0.56
       },
       {
        "w": "se",
-       "s": 0.74,
-       "e": 0.92
+       "s": 0.56,
+       "e": 0.68
       },
       {
        "w": "dirige",
-       "s": 0.92,
-       "e": 1.42
+       "s": 0.68,
+       "e": 1.04
       },
       {
        "w": "maintenant",
-       "s": 1.42,
-       "e": 1.78
+       "s": 1.04,
+       "e": 1.4
       },
       {
        "w": "vers",
-       "s": 1.78,
-       "e": 2.08
+       "s": 1.4,
+       "e": 1.56
       },
       {
        "w": "le",
-       "s": 2.08,
-       "e": 2.24
+       "s": 1.56,
+       "e": 1.7
       },
       {
        "w": "restaurant.",
-       "s": 2.24,
-       "e": 2.7
+       "s": 1.7,
+       "e": 2.12
       }
      ]
     },
     {
      "text": "L’application lui fournit un itinéraire et actualise les informations nécessaires à son déplacement.",
-     "start": 3.709,
-     "end": 10.4,
+     "start": 3.169,
+     "end": 8.414,
      "sim": 1.0,
      "asr": "L'application lui fournit un itinéraire et actualise les informations nécessaires à son déplacement.",
      "words": [
       {
        "w": "L",
-       "s": 3.709,
-       "e": 3.929
+       "s": 3.169,
+       "e": 3.269
       },
       {
        "w": "'application",
-       "s": 3.929,
-       "e": 4.569
+       "s": 3.269,
+       "e": 3.809
       },
       {
        "w": "lui",
-       "s": 4.569,
-       "e": 4.749
+       "s": 3.809,
+       "e": 3.949
       },
       {
        "w": "fournit",
-       "s": 4.749,
-       "e": 5.269
+       "s": 3.949,
+       "e": 4.329
       },
       {
        "w": "un",
-       "s": 5.269,
-       "e": 5.409
+       "s": 4.329,
+       "e": 4.429
       },
       {
        "w": "itinéraire",
-       "s": 5.409,
-       "e": 6.229
+       "s": 4.429,
+       "e": 5.269
       },
       {
        "w": "et",
-       "s": 6.229,
-       "e": 6.389
+       "s": 5.269,
+       "e": 5.529
       },
       {
        "w": "actualise",
-       "s": 6.389,
-       "e": 7.229
+       "s": 5.529,
+       "e": 6.109
       },
       {
        "w": "les",
-       "s": 7.229,
-       "e": 7.389
+       "s": 6.109,
+       "e": 6.209
       },
       {
        "w": "informations",
-       "s": 7.389,
-       "e": 7.849
+       "s": 6.209,
+       "e": 6.549
       },
       {
        "w": "nécessaires",
-       "s": 7.849,
-       "e": 9.069
+       "s": 6.549,
+       "e": 7.449
       },
       {
        "w": "à",
-       "s": 9.069,
-       "e": 9.189
+       "s": 7.449,
+       "e": 7.569
       },
       {
        "w": "son",
-       "s": 9.189,
-       "e": 9.389
+       "s": 7.569,
+       "e": 7.689
       },
       {
        "w": "déplacement.",
-       "s": 9.389,
-       "e": 10.089
+       "s": 7.689,
+       "e": 8.229
       }
      ]
     }
    ]
   },
   "s08": {
-   "duration": 9.651,
+   "duration": 8.528,
    "sentences": [
     {
      "text": "Une fois sur place, le livreur récupère la commande.",
      "start": 0.0,
-     "end": 3.132,
+     "end": 3.251,
      "sim": 1.0,
      "asr": "Une fois sur place, le livreur récupère la commande.",
      "words": [
       {
        "w": "Une",
        "s": 0.0,
-       "e": 0.16
+       "e": 0.14
       },
       {
        "w": "fois",
-       "s": 0.16,
-       "e": 0.36
+       "s": 0.14,
+       "e": 0.32
       },
       {
        "w": "sur",
-       "s": 0.36,
-       "e": 0.58
+       "s": 0.32,
+       "e": 0.5
       },
       {
        "w": "place,",
-       "s": 0.58,
-       "e": 0.84
+       "s": 0.5,
+       "e": 0.76
       },
       {
        "w": "le",
-       "s": 1.26,
-       "e": 1.36
+       "s": 1.04,
+       "e": 1.12
       },
       {
        "w": "livreur",
-       "s": 1.36,
-       "e": 1.8
+       "s": 1.12,
+       "e": 1.52
       },
       {
        "w": "récupère",
-       "s": 1.8,
-       "e": 2.34
+       "s": 1.52,
+       "e": 2.0
       },
       {
        "w": "la",
-       "s": 2.34,
-       "e": 2.46
+       "s": 2.0,
+       "e": 2.1
       },
       {
        "w": "commande.",
-       "s": 2.46,
-       "e": 2.96
+       "s": 2.1,
+       "e": 2.62
       }
      ]
     },
     {
      "text": "Le système actualise son statut et peut désormais suivre la progression de la livraison.",
-     "start": 3.732,
-     "end": 9.651,
+     "start": 3.851,
+     "end": 8.528,
      "sim": 1.0,
      "asr": "Le système actualise son statut et peut désormais suivre la progression de la livraison.",
      "words": [
       {
        "w": "Le",
-       "s": 3.732,
-       "e": 3.972
+       "s": 3.851,
+       "e": 3.951
       },
       {
        "w": "système",
-       "s": 3.972,
-       "e": 4.412
+       "s": 3.951,
+       "e": 4.291
       },
       {
        "w": "actualise",
-       "s": 4.412,
-       "e": 5.192
+       "s": 4.291,
+       "e": 4.991
       },
       {
        "w": "son",
-       "s": 5.192,
-       "e": 5.432
+       "s": 4.991,
+       "e": 5.151
       },
       {
        "w": "statut",
-       "s": 5.432,
-       "e": 5.852
+       "s": 5.151,
+       "e": 5.571
       },
       {
        "w": "et",
-       "s": 5.852,
-       "e": 6.232
+       "s": 5.571,
+       "e": 5.991
       },
       {
        "w": "peut",
-       "s": 6.232,
-       "e": 6.412
+       "s": 5.991,
+       "e": 6.131
       },
       {
        "w": "désormais",
-       "s": 6.412,
-       "e": 7.052
+       "s": 6.131,
+       "e": 6.611
       },
       {
        "w": "suivre",
-       "s": 7.052,
-       "e": 7.392
+       "s": 6.611,
+       "e": 6.831
       },
       {
        "w": "la",
-       "s": 7.392,
-       "e": 7.772
+       "s": 6.831,
+       "e": 7.091
       },
       {
        "w": "progression",
-       "s": 7.772,
-       "e": 8.312
+       "s": 7.091,
+       "e": 7.491
       },
       {
        "w": "de",
-       "s": 8.312,
-       "e": 8.712
+       "s": 7.491,
+       "e": 7.731
       },
       {
        "w": "la",
-       "s": 8.712,
-       "e": 8.832
+       "s": 7.731,
+       "e": 7.831
       },
       {
        "w": "livraison.",
-       "s": 8.832,
-       "e": 9.372
+       "s": 7.831,
+       "e": 8.291
       }
      ]
     }
    ]
   },
   "s09": {
-   "duration": 12.095,
+   "duration": 10.733,
    "sentences": [
     {
      "text": "Le livreur prend ensuite la route vers le client.",
      "start": 0.0,
-     "end": 3.005,
+     "end": 2.832,
      "sim": 1.0,
      "asr": "Le livreur prend ensuite la route vers le client.",
      "words": [
       {
        "w": "Le",
        "s": 0.0,
-       "e": 0.28
+       "e": 0.14
       },
       {
        "w": "livreur",
-       "s": 0.28,
-       "e": 0.78
+       "s": 0.14,
+       "e": 0.56
       },
       {
        "w": "prend",
-       "s": 0.78,
-       "e": 1.02
+       "s": 0.56,
+       "e": 0.74
       },
       {
        "w": "ensuite",
-       "s": 1.02,
-       "e": 1.42
+       "s": 0.74,
+       "e": 1.1
       },
       {
        "w": "la",
-       "s": 1.42,
-       "e": 1.72
+       "s": 1.1,
+       "e": 1.36
       },
       {
        "w": "route",
-       "s": 1.72,
-       "e": 1.92
+       "s": 1.36,
+       "e": 1.54
       },
       {
        "w": "vers",
-       "s": 1.92,
-       "e": 2.2
+       "s": 1.54,
+       "e": 1.74
       },
       {
        "w": "le",
-       "s": 2.2,
-       "e": 2.36
+       "s": 1.74,
+       "e": 1.9
       },
       {
        "w": "client.",
-       "s": 2.36,
-       "e": 2.66
+       "s": 1.9,
+       "e": 2.2
       }
      ]
     },
     {
      "text": "Grâce aux informations de localisation et à la navigation, le système peut estimer sa progression jusqu’à la destination finale.",
-     "start": 3.605,
-     "end": 12.095,
+     "start": 3.432,
+     "end": 10.733,
      "sim": 1.0,
      "asr": "Grâce aux informations de localisation et à la navigation, le système peut estimer sa progression jusqu'à la destination finale.",
      "words": [
       {
        "w": "Grâce",
-       "s": 3.605,
-       "e": 4.025
+       "s": 3.432,
+       "e": 3.752
       },
       {
        "w": "aux",
-       "s": 4.025,
-       "e": 4.165
+       "s": 3.752,
+       "e": 3.852
       },
       {
        "w": "informations",
-       "s": 4.165,
-       "e": 4.645
+       "s": 3.852,
+       "e": 4.212
       },
       {
        "w": "de",
-       "s": 4.645,
-       "e": 5.105
+       "s": 4.212,
+       "e": 4.612
       },
       {
        "w": "localisation",
-       "s": 5.105,
-       "e": 5.965
+       "s": 4.612,
+       "e": 5.372
       },
       {
        "w": "et",
-       "s": 5.965,
-       "e": 6.305
+       "s": 5.372,
+       "e": 5.752
       },
       {
        "w": "à",
-       "s": 6.305,
-       "e": 6.405
+       "s": 5.752,
+       "e": 5.852
       },
       {
        "w": "la",
-       "s": 6.405,
-       "e": 6.485
+       "s": 5.852,
+       "e": 5.932
       },
       {
        "w": "navigation,",
-       "s": 6.485,
-       "e": 7.065
+       "s": 5.932,
+       "e": 6.452
       },
       {
        "w": "le",
-       "s": 7.645,
-       "e": 7.805
+       "s": 6.972,
+       "e": 7.052
       },
       {
        "w": "système",
-       "s": 7.805,
-       "e": 8.205
+       "s": 7.052,
+       "e": 7.412
       },
       {
        "w": "peut",
-       "s": 8.205,
-       "e": 8.565
+       "s": 7.412,
+       "e": 7.632
       },
       {
        "w": "estimer",
-       "s": 8.565,
-       "e": 9.085
+       "s": 7.632,
+       "e": 8.112
       },
       {
        "w": "sa",
-       "s": 9.085,
-       "e": 9.225
+       "s": 8.112,
+       "e": 8.212
       },
       {
        "w": "progression",
-       "s": 9.225,
-       "e": 9.745
+       "s": 8.212,
+       "e": 8.692
       },
       {
        "w": "jusqu",
-       "s": 9.745,
-       "e": 10.305
+       "s": 8.692,
+       "e": 9.192
       },
       {
        "w": "'à",
-       "s": 10.305,
-       "e": 10.545
+       "s": 9.192,
+       "e": 9.372
       },
       {
        "w": "la",
-       "s": 10.545,
-       "e": 10.645
+       "s": 9.372,
+       "e": 9.452
       },
       {
        "w": "destination",
-       "s": 10.645,
-       "e": 11.245
+       "s": 9.452,
+       "e": 10.012
       },
       {
        "w": "finale.",
-       "s": 11.245,
-       "e": 11.685
+       "s": 10.012,
+       "e": 10.352
       }
      ]
     }
    ]
   },
   "s10": {
-   "duration": 17.557,
+   "duration": 15.539,
    "sentences": [
     {
      "text": "Et voilà.",
      "start": 0.0,
-     "end": 0.677,
+     "end": 1.161,
      "sim": 1.0,
      "asr": "Et voilà.",
      "words": [
@@ -1604,204 +1604,204 @@
     },
     {
      "text": "En quelques minutes, une simple commande a mobilisé un réseau de serveurs, des données géographiques, des algorithmes, un restaurant et un livreur.",
-     "start": 1.277,
-     "end": 11.334,
+     "start": 1.761,
+     "end": 10.048,
      "sim": 1.0,
      "asr": "En quelques minutes, une simple commande a mobilisé un réseau de serveurs, des données géographiques, des algorithmes, un restaurant et un livreur.",
      "words": [
       {
        "w": "En",
-       "s": 1.277,
-       "e": 1.557
+       "s": 1.761,
+       "e": 1.901
       },
       {
        "w": "quelques",
-       "s": 1.557,
-       "e": 1.777
+       "s": 1.901,
+       "e": 2.081
       },
       {
        "w": "minutes,",
-       "s": 1.777,
-       "e": 2.277
+       "s": 2.081,
+       "e": 2.541
       },
       {
        "w": "une",
-       "s": 2.577,
-       "e": 2.797
+       "s": 2.861,
+       "e": 3.041
       },
       {
        "w": "simple",
-       "s": 2.797,
-       "e": 3.197
+       "s": 3.041,
+       "e": 3.341
       },
       {
        "w": "commande",
-       "s": 3.197,
-       "e": 3.837
+       "s": 3.341,
+       "e": 3.921
       },
       {
        "w": "a",
-       "s": 3.837,
-       "e": 3.917
+       "s": 3.921,
+       "e": 3.981
       },
       {
        "w": "mobilisé",
-       "s": 3.917,
-       "e": 4.637
+       "s": 3.981,
+       "e": 4.541
       },
       {
        "w": "un",
-       "s": 4.637,
-       "e": 4.837
+       "s": 4.541,
+       "e": 4.661
       },
       {
        "w": "réseau",
-       "s": 4.837,
-       "e": 5.217
+       "s": 4.661,
+       "e": 4.981
       },
       {
        "w": "de",
-       "s": 5.217,
-       "e": 5.297
+       "s": 4.981,
+       "e": 5.061
       },
       {
        "w": "serveurs,",
-       "s": 5.297,
-       "e": 5.957
+       "s": 5.061,
+       "e": 5.681
       },
       {
        "w": "des",
-       "s": 6.197,
-       "e": 6.397
+       "s": 5.841,
+       "e": 6.081
       },
       {
        "w": "données",
-       "s": 6.397,
-       "e": 6.697
+       "s": 6.081,
+       "e": 6.301
       },
       {
        "w": "géographiques,",
-       "s": 6.697,
-       "e": 7.637
+       "s": 6.301,
+       "e": 7.141
       },
       {
        "w": "des",
-       "s": 7.997,
-       "e": 8.097
+       "s": 7.381,
+       "e": 7.461
       },
       {
        "w": "algorithmes,",
-       "s": 8.097,
-       "e": 8.957
+       "s": 7.461,
+       "e": 8.201
       },
       {
        "w": "un",
-       "s": 9.237,
-       "e": 9.417
+       "s": 8.361,
+       "e": 8.521
       },
       {
        "w": "restaurant",
-       "s": 9.417,
-       "e": 9.877
+       "s": 8.521,
+       "e": 8.961
       },
       {
        "w": "et",
-       "s": 9.877,
-       "e": 10.317
+       "s": 8.961,
+       "e": 9.281
       },
       {
        "w": "un",
-       "s": 10.317,
-       "e": 10.457
+       "s": 9.281,
+       "e": 9.381
       },
       {
        "w": "livreur.",
-       "s": 10.457,
-       "e": 11.077
+       "s": 9.381,
+       "e": 9.861
       }
      ]
     },
     {
      "text": "C’est cette coordination technologique qui permet à Uber Eats de fonctionner à grande échelle.",
-     "start": 11.934,
-     "end": 17.557,
+     "start": 10.648,
+     "end": 15.539,
      "sim": 1.0,
      "asr": "C'est cette coordination technologique qui permet à Uber Eats de fonctionner à grande échelle.",
      "words": [
       {
        "w": "C",
-       "s": 11.934,
-       "e": 12.114
+       "s": 10.648,
+       "e": 10.788
       },
       {
        "w": "'est",
-       "s": 12.114,
-       "e": 12.194
+       "s": 10.788,
+       "e": 10.848
       },
       {
        "w": "cette",
-       "s": 12.194,
-       "e": 12.414
+       "s": 10.848,
+       "e": 11.028
       },
       {
        "w": "coordination",
-       "s": 12.414,
-       "e": 12.974
+       "s": 11.028,
+       "e": 11.488
       },
       {
        "w": "technologique",
-       "s": 12.974,
-       "e": 13.934
+       "s": 11.488,
+       "e": 12.368
       },
       {
        "w": "qui",
-       "s": 13.934,
-       "e": 14.154
+       "s": 12.368,
+       "e": 12.768
       },
       {
        "w": "permet",
-       "s": 14.154,
-       "e": 14.514
+       "s": 12.768,
+       "e": 13.048
       },
       {
        "w": "à",
-       "s": 14.514,
-       "e": 14.714
+       "s": 13.048,
+       "e": 13.228
       },
       {
        "w": "Uber",
-       "s": 14.714,
-       "e": 14.954
+       "s": 13.228,
+       "e": 13.408
       },
       {
        "w": "Eats",
-       "s": 14.954,
-       "e": 15.414
+       "s": 13.408,
+       "e": 13.808
       },
       {
        "w": "de",
-       "s": 15.414,
-       "e": 15.854
+       "s": 13.808,
+       "e": 14.028
       },
       {
        "w": "fonctionner",
-       "s": 15.854,
-       "e": 16.474
+       "s": 14.028,
+       "e": 14.568
       },
       {
        "w": "à",
-       "s": 16.474,
-       "e": 16.574
+       "s": 14.568,
+       "e": 14.708
       },
       {
        "w": "grande",
-       "s": 16.574,
-       "e": 16.794
+       "s": 14.708,
+       "e": 14.908
       },
       {
        "w": "échelle.",
-       "s": 16.794,
-       "e": 17.314
+       "s": 14.908,
+       "e": 15.368
       }
      ]
     }

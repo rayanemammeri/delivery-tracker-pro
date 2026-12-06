@@ -1,21 +1,21 @@
 {
  "fps": 30,
  "transition": 18,
- "total": 5917,
+ "total": 5457,
  "scenes": [
   {
    "id": "s01",
    "title": "Le client passe commande",
    "start": 0,
-   "duration": 835,
+   "duration": 779,
    "voiceStart": 162,
-   "voiceFrames": 385,
+   "voiceFrames": 329,
    "voiceFile": "voice/s01.wav",
    "sentences": [
     {
      "text": "Tout commence lorsqu’un client ouvre Uber Eats et passe une commande.",
      "start": 162,
-     "end": 278,
+     "end": 271,
      "words": [
       {
        "w": "Tout",
@@ -35,149 +35,149 @@
       {
        "w": "'un",
        "s": 185,
-       "e": 195
+       "e": 192
       },
       {
        "w": "client",
-       "s": 195,
-       "e": 202
+       "s": 192,
+       "e": 200
       },
       {
        "w": "ouvre",
-       "s": 202,
-       "e": 216
+       "s": 200,
+       "e": 215
       },
       {
        "w": "Uber",
-       "s": 216,
+       "s": 215,
        "e": 223
       },
       {
        "w": "Eats",
        "s": 223,
-       "e": 234
+       "e": 237
       },
       {
        "w": "et",
-       "s": 234,
+       "s": 237,
        "e": 242
       },
       {
        "w": "passe",
        "s": 242,
-       "e": 250
+       "e": 247
       },
       {
        "w": "une",
-       "s": 250,
-       "e": 255
+       "s": 247,
+       "e": 253
       },
       {
        "w": "commande.",
-       "s": 255,
-       "e": 272
+       "s": 253,
+       "e": 267
       }
      ]
     },
     {
      "text": "Mais derrière ce simple geste se déclenche un système technologique complexe qui va coordonner plusieurs acteurs en temps réel.",
-     "start": 296,
-     "end": 546,
+     "start": 289,
+     "end": 491,
      "words": [
       {
        "w": "Mais",
-       "s": 296,
-       "e": 303
+       "s": 289,
+       "e": 293
       },
       {
        "w": "derrière",
-       "s": 303,
-       "e": 311
+       "s": 293,
+       "e": 300
       },
       {
        "w": "ce",
-       "s": 311,
-       "e": 322
+       "s": 300,
+       "e": 309
       },
       {
        "w": "simple",
-       "s": 322,
-       "e": 333
+       "s": 309,
+       "e": 317
       },
       {
        "w": "geste",
-       "s": 333,
-       "e": 352
+       "s": 317,
+       "e": 335
       },
       {
        "w": "se",
-       "s": 352,
-       "e": 355
+       "s": 335,
+       "e": 337
       },
       {
        "w": "déclenche",
-       "s": 355,
-       "e": 375
+       "s": 337,
+       "e": 351
       },
       {
        "w": "un",
-       "s": 375,
-       "e": 378
+       "s": 351,
+       "e": 355
       },
       {
        "w": "système",
-       "s": 378,
-       "e": 391
+       "s": 355,
+       "e": 365
       },
       {
        "w": "technologique",
-       "s": 391,
-       "e": 419
+       "s": 365,
+       "e": 387
       },
       {
        "w": "complexe",
-       "s": 419,
-       "e": 449
+       "s": 387,
+       "e": 414
       },
       {
        "w": "qui",
-       "s": 449,
-       "e": 453
+       "s": 414,
+       "e": 417
       },
       {
        "w": "va",
-       "s": 453,
-       "e": 459
+       "s": 417,
+       "e": 421
       },
       {
        "w": "coordonner",
-       "s": 459,
-       "e": 477
+       "s": 421,
+       "e": 436
       },
       {
        "w": "plusieurs",
-       "s": 477,
-       "e": 489
+       "s": 436,
+       "e": 444
       },
       {
        "w": "acteurs",
-       "s": 489,
-       "e": 510
+       "s": 444,
+       "e": 463
       },
       {
        "w": "en",
-       "s": 510,
-       "e": 520
+       "s": 463,
+       "e": 468
       },
       {
        "w": "temps",
-       "s": 520,
-       "e": 525
+       "s": 468,
+       "e": 472
       },
       {
        "w": "réel.",
-       "s": 525,
-       "e": 539
+       "s": 472,
+       "e": 486
       }
      ]
     }
@@ -186,158 +186,158 @@
   {
    "id": "s02",
    "title": "Le système reçoit la commande",
-   "start": 817,
-   "duration": 491,
+   "start": 761,
+   "duration": 450,
    "voiceStart": 36,
-   "voiceFrames": 377,
+   "voiceFrames": 336,
    "voiceFile": "voice/s02.wav",
    "sentences": [
     {
      "text": "Une fois la commande validée, les serveurs d’Uber reçoivent les informations nécessaires.",
      "start": 36,
-     "end": 207,
+     "end": 186,
      "words": [
       {
        "w": "Une",
        "s": 36,
-       "e": 44
+       "e": 40
       },
       {
        "w": "fois",
-       "s": 44,
-       "e": 51
+       "s": 40,
+       "e": 46
       },
       {
        "w": "la",
-       "s": 51,
-       "e": 56
+       "s": 46,
+       "e": 49
       },
       {
        "w": "commande",
-       "s": 56,
-       "e": 69
+       "s": 49,
+       "e": 60
       },
       {
        "w": "validée,",
-       "s": 69,
-       "e": 85
+       "s": 60,
+       "e": 73
       },
       {
        "w": "les",
-       "s": 95,
-       "e": 98
+       "s": 83,
+       "e": 86
       },
       {
        "w": "serveurs",
-       "s": 98,
-       "e": 113
+       "s": 86,
+       "e": 97
       },
       {
-       "w": "d",
-       "s": 113,
-       "e": 118
+       "w": "du",
+       "s": 97,
+       "e": 100
       },
       {
-       "w": "'UBER",
-       "s": 118,
-       "e": 128
+       "w": "beurre",
+       "s": 100,
+       "e": 112
       },
       {
        "w": "reçoivent",
-       "s": 128,
-       "e": 152
+       "s": 112,
+       "e": 124
       },
       {
        "w": "les",
-       "s": 152,
-       "e": 156
+       "s": 124,
+       "e": 129
       },
       {
        "w": "informations",
-       "s": 156,
-       "e": 170
+       "s": 129,
+       "e": 141
       },
       {
        "w": "nécessaires.",
-       "s": 170,
-       "e": 199
+       "s": 141,
+       "e": 169
       }
      ]
     },
     {
      "text": "Le système doit maintenant organiser la préparation du repas et trouver un livreur disponible.",
-     "start": 225,
-     "end": 413,
+     "start": 204,
+     "end": 371,
      "words": [
       {
        "w": "Le",
-       "s": 225,
-       "e": 231
+       "s": 204,
+       "e": 209
       },
       {
        "w": "système",
-       "s": 231,
-       "e": 247
+       "s": 209,
+       "e": 220
       },
       {
        "w": "doit",
-       "s": 247,
-       "e": 259
+       "s": 220,
+       "e": 230
       },
       {
        "w": "maintenant",
-       "s": 259,
-       "e": 272
+       "s": 230,
+       "e": 240
       },
       {
        "w": "organiser",
-       "s": 272,
-       "e": 294
+       "s": 240,
+       "e": 260
       },
       {
        "w": "la",
-       "s": 294,
-       "e": 300
+       "s": 260,
+       "e": 264
       },
       {
        "w": "préparation",
-       "s": 300,
-       "e": 325
+       "s": 264,
+       "e": 284
       },
       {
        "w": "du",
-       "s": 325,
-       "e": 329
+       "s": 284,
+       "e": 288
       },
       {
        "w": "repas",
-       "s": 329,
-       "e": 345
+       "s": 288,
+       "e": 301
       },
       {
        "w": "et",
-       "s": 345,
-       "e": 352
+       "s": 301,
+       "e": 318
       },
       {
        "w": "trouver",
-       "s": 352,
-       "e": 361
+       "s": 318,
+       "e": 325
       },
       {
        "w": "un",
-       "s": 361,
-       "e": 370
+       "s": 325,
+       "e": 332
       },
       {
        "w": "livreur",
-       "s": 370,
-       "e": 384
+       "s": 332,
+       "e": 344
       },
       {
        "w": "disponible.",
-       "s": 384,
-       "e": 405
+       "s": 344,
+       "e": 365
       }
      ]
     }
@@ -346,257 +346,257 @@
   {
    "id": "s03",
    "title": "La ville découpée en zones géographiques",
-   "start": 1290,
-   "duration": 839,
+   "start": 1193,
+   "duration": 791,
    "voiceStart": 36,
-   "voiceFrames": 641,
+   "voiceFrames": 593,
    "voiceFile": "voice/s03.wav",
    "sentences": [
     {
      "text": "Pour analyser l’espace géographique, Uber utilise notamment une technologie appelée H3.",
      "start": 36,
-     "end": 211,
+     "end": 197,
      "words": [
       {
        "w": "Pour",
        "s": 36,
-       "e": 43
+       "e": 40
       },
       {
        "w": "analyser",
-       "s": 43,
-       "e": 62
+       "s": 40,
+       "e": 56
       },
       {
        "w": "l",
-       "s": 62,
-       "e": 65
+       "s": 56,
+       "e": 58
       },
       {
        "w": "'espace",
-       "s": 65,
-       "e": 71
+       "s": 58,
+       "e": 64
       },
       {
        "w": "géographique,",
-       "s": 71,
-       "e": 103
+       "s": 64,
+       "e": 91
       },
       {
-       "w": "Uber",
-       "s": 107,
-       "e": 114
+       "w": "Hubert",
+       "s": 97,
+       "e": 110
       },
       {
        "w": "utilise",
-       "s": 114,
-       "e": 130
+       "s": 110,
+       "e": 121
       },
       {
        "w": "notamment",
-       "s": 130,
-       "e": 144
+       "s": 121,
+       "e": 134
       },
       {
        "w": "une",
-       "s": 144,
-       "e": 152
+       "s": 134,
+       "e": 140
       },
       {
        "w": "technologie",
-       "s": 152,
-       "e": 175
+       "s": 140,
+       "e": 160
       },
       {
        "w": "appelée",
-       "s": 175,
-       "e": 188
+       "s": 160,
+       "e": 174
       },
       {
        "w": "H3.",
-       "s": 188,
-       "e": 202
+       "s": 174,
+       "e": 189
       }
      ]
     },
     {
      "text": "Elle permet de diviser la surface terrestre en cellules hexagonales.",
-     "start": 229,
-     "end": 358,
+     "start": 215,
+     "end": 343,
      "words": [
       {
-       "w": "elle",
-       "s": 229,
-       "e": 233
+       "w": "Elle",
+       "s": 215,
+       "e": 219
       },
       {
        "w": "permet",
-       "s": 233,
-       "e": 244
+       "s": 219,
+       "e": 227
       },
       {
        "w": "de",
-       "s": 244,
-       "e": 250
+       "s": 227,
+       "e": 233
       },
       {
        "w": "diviser",
-       "s": 250,
-       "e": 268
+       "s": 233,
+       "e": 245
       },
       {
        "w": "la",
-       "s": 268,
-       "e": 272
+       "s": 245,
+       "e": 248
       },
       {
        "w": "surface",
-       "s": 272,
-       "e": 284
+       "s": 248,
+       "e": 256
       },
       {
        "w": "terrestre",
-       "s": 284,
-       "e": 308
+       "s": 256,
+       "e": 278
       },
       {
        "w": "en",
-       "s": 308,
-       "e": 312
+       "s": 278,
+       "e": 282
       },
       {
-       "w": "cellules",
-       "s": 312,
-       "e": 327
+       "w": "cellule",
+       "s": 282,
+       "e": 296
       },
       {
-       "w": "hexagonales.",
-       "s": 327,
-       "e": 350
+       "w": "hexagonale.",
+       "s": 296,
+       "e": 319
       }
      ]
     },
     {
      "text": "Chaque cellule possède un identifiant unique.",
-     "start": 376,
-     "end": 448,
+     "start": 361,
+     "end": 437,
      "words": [
       {
        "w": "Chaque",
-       "s": 376,
-       "e": 386
+       "s": 361,
+       "e": 371
       },
       {
        "w": "cellule",
-       "s": 386,
-       "e": 395
+       "s": 371,
+       "e": 382
       },
       {
        "w": "possède",
-       "s": 395,
-       "e": 409
+       "s": 382,
+       "e": 395
       },
       {
        "w": "un",
-       "s": 409,
-       "e": 412
+       "s": 395,
+       "e": 398
       },
       {
        "w": "identifiant",
-       "s": 412,
-       "e": 430
+       "s": 398,
+       "e": 417
       },
       {
        "w": "unique.",
-       "s": 430,
-       "e": 438
+       "s": 417,
+       "e": 426
       }
      ]
     },
     {
      "text": "Cette organisation facilite l’analyse de la proximité géographique et la gestion des données de localisation.",
-     "start": 466,
-     "end": 677,
+     "start": 455,
+     "end": 628,
      "words": [
       {
        "w": "Cette",
-       "s": 466,
-       "e": 474
+       "s": 455,
+       "e": 460
       },
       {
        "w": "organisation",
-       "s": 474,
-       "e": 493
+       "s": 460,
+       "e": 476
       },
       {
        "w": "facilite",
-       "s": 493,
-       "e": 519
+       "s": 476,
+       "e": 497
       },
       {
        "w": "l",
-       "s": 519,
-       "e": 524
+       "s": 497,
+       "e": 500
       },
       {
        "w": "'analyse",
-       "s": 524,
-       "e": 539
+       "s": 500,
+       "e": 512
       },
       {
        "w": "de",
-       "s": 539,
-       "e": 543
+       "s": 512,
+       "e": 515
       },
       {
        "w": "la",
-       "s": 543,
-       "e": 547
+       "s": 515,
+       "e": 518
       },
       {
        "w": "proximité",
-       "s": 547,
-       "e": 570
+       "s": 518,
+       "e": 535
       },
       {
        "w": "géographique",
-       "s": 570,
-       "e": 599
+       "s": 535,
+       "e": 559
       },
       {
        "w": "et",
-       "s": 599,
-       "e": 606
+       "s": 559,
+       "e": 569
       },
       {
        "w": "la",
-       "s": 606,
-       "e": 610
+       "s": 569,
+       "e": 573
       },
       {
        "w": "gestion",
-       "s": 610,
-       "e": 624
+       "s": 573,
+       "e": 585
       },
       {
        "w": "des",
-       "s": 624,
-       "e": 629
+       "s": 585,
+       "e": 589
       },
       {
        "w": "données",
-       "s": 629,
-       "e": 638
+       "s": 589,
+       "e": 596
       },
       {
        "w": "de",
-       "s": 638,
-       "e": 644
+       "s": 596,
+       "e": 600
       },
       {
        "w": "localisation.",
-       "s": 644,
-       "e": 668
+       "s": 600,
+       "e": 621
       }
      ]
     }
@@ -605,220 +605,220 @@
   {
    "id": "s04",
    "title": "Recherche du meilleur livreur",
-   "start": 2111,
-   "duration": 717,
+   "start": 1966,
+   "duration": 651,
    "voiceStart": 48,
-   "voiceFrames": 477,
+   "voiceFrames": 411,
    "voiceFile": "voice/s04.wav",
    "sentences": [
     {
      "text": "L’algorithme analyse les possibilités.",
      "start": 48,
-     "end": 114,
+     "end": 112,
      "words": [
       {
        "w": "L",
        "s": 48,
-       "e": 54
+       "e": 52
       },
       {
        "w": "'algorithme",
-       "s": 54,
-       "e": 69
+       "s": 52,
+       "e": 68
       },
       {
        "w": "analyse",
-       "s": 69,
-       "e": 79
+       "s": 68,
+       "e": 80
       },
       {
        "w": "les",
-       "s": 79,
-       "e": 85
+       "s": 80,
+       "e": 86
       },
       {
        "w": "possibilités.",
-       "s": 85,
-       "e": 105
+       "s": 86,
+       "e": 107
       }
      ]
     },
     {
      "text": "Il ne regarde pas uniquement qui est le plus proche.",
-     "start": 132,
-     "end": 222,
+     "start": 130,
+     "end": 203,
      "words": [
       {
-       "w": "il",
-       "s": 132,
-       "e": 139
+       "w": "Il",
+       "s": 130,
+       "e": 134
       },
       {
        "w": "ne",
-       "s": 139,
-       "e": 143
+       "s": 134,
+       "e": 137
       },
       {
        "w": "regarde",
-       "s": 143,
-       "e": 155
+       "s": 137,
+       "e": 144
       },
       {
        "w": "pas",
-       "s": 155,
-       "e": 164
+       "s": 144,
+       "e": 153
       },
       {
        "w": "uniquement",
-       "s": 164,
-       "e": 182
+       "s": 153,
+       "e": 168
       },
       {
        "w": "qui",
-       "s": 182,
-       "e": 188
+       "s": 168,
+       "e": 174
       },
       {
        "w": "est",
-       "s": 188,
-       "e": 190
+       "s": 174,
+       "e": 178
       },
       {
        "w": "le",
-       "s": 190,
-       "e": 193
+       "s": 178,
+       "e": 181
       },
       {
        "w": "plus",
-       "s": 193,
-       "e": 200
+       "s": 181,
+       "e": 186
       },
       {
        "w": "proche.",
-       "s": 200,
-       "e": 214
+       "s": 186,
+       "e": 198
       }
      ]
     },
     {
      "text": "Il peut également prendre en compte la disponibilité des livreurs, le temps estimé pour rejoindre le restaurant et l’efficacité globale du trajet.",
-     "start": 240,
-     "end": 524,
+     "start": 221,
+     "end": 458,
      "words": [
       {
        "w": "Il",
-       "s": 240,
-       "e": 245
+       "s": 221,
+       "e": 225
       },
       {
        "w": "peut",
-       "s": 245,
-       "e": 251
+       "s": 225,
+       "e": 230
       },
       {
        "w": "également",
-       "s": 251,
-       "e": 262
+       "s": 230,
+       "e": 239
       },
       {
        "w": "prendre",
-       "s": 262,
-       "e": 276
+       "s": 239,
+       "e": 250
       },
       {
        "w": "en",
-       "s": 276,
-       "e": 283
+       "s": 250,
+       "e": 257
       },
       {
        "w": "compte",
-       "s": 283,
-       "e": 293
+       "s": 257,
+       "e": 265
       },
       {
        "w": "la",
-       "s": 293,
-       "e": 298
+       "s": 265,
+       "e": 269
       },
       {
        "w": "disponibilité",
-       "s": 298,
-       "e": 327
+       "s": 269,
+       "e": 293
       },
       {
        "w": "des",
-       "s": 327,
-       "e": 335
+       "s": 293,
+       "e": 296
       },
       {
        "w": "livreurs,",
-       "s": 335,
-       "e": 358
+       "s": 296,
+       "e": 311
       },
       {
        "w": "le",
-       "s": 369,
-       "e": 377
+       "s": 318,
+       "e": 326
       },
       {
        "w": "temps",
-       "s": 377,
-       "e": 384
+       "s": 326,
+       "e": 333
       },
       {
        "w": "estimé",
-       "s": 384,
-       "e": 401
+       "s": 333,
+       "e": 351
       },
       {
        "w": "pour",
-       "s": 401,
-       "e": 408
+       "s": 351,
+       "e": 356
       },
       {
        "w": "rejoindre",
-       "s": 408,
-       "e": 427
+       "s": 356,
+       "e": 371
       },
       {
        "w": "le",
-       "s": 427,
-       "e": 432
+       "s": 371,
+       "e": 375
       },
       {
        "w": "restaurant",
-       "s": 432,
-       "e": 448
+       "s": 375,
+       "e": 389
       },
       {
        "w": "et",
-       "s": 448,
-       "e": 458
+       "s": 389,
+       "e": 402
       },
       {
        "w": "l",
-       "s": 458,
-       "e": 462
+       "s": 402,
+       "e": 405
       },
       {
        "w": "'efficacité",
-       "s": 462,
-       "e": 483
+       "s": 405,
+       "e": 422
       },
       {
        "w": "globale",
-       "s": 483,
-       "e": 500
+       "s": 422,
+       "e": 435
       },
       {
        "w": "du",
-       "s": 500,
-       "e": 504
+       "s": 435,
+       "e": 440
       },
       {
        "w": "trajet.",
-       "s": 504,
-       "e": 516
+       "s": 440,
+       "e": 452
       }
      ]
     }
@@ -827,165 +827,165 @@
   {
    "id": "s05",
    "title": "Le livreur reçoit la proposition",
-   "start": 2810,
-   "duration": 489,
+   "start": 2599,
+   "duration": 459,
    "voiceStart": 36,
-   "voiceFrames": 363,
+   "voiceFrames": 333,
    "voiceFile": "voice/s05.wav",
    "sentences": [
     {
      "text": "Lorsqu’un livreur est sélectionné, une proposition apparaît sur son téléphone.",
      "start": 36,
-     "end": 190,
+     "end": 167,
      "words": [
       {
        "w": "Lorsqu",
        "s": 36,
-       "e": 50
+       "e": 47
       },
       {
        "w": "'un",
-       "s": 50,
-       "e": 53
+       "s": 47,
+       "e": 50
       },
       {
        "w": "livreur",
-       "s": 53,
-       "e": 71
+       "s": 50,
+       "e": 62
       },
       {
        "w": "est",
-       "s": 71,
-       "e": 76
+       "s": 62,
+       "e": 66
       },
       {
        "w": "sélectionné,",
-       "s": 76,
-       "e": 99
+       "s": 66,
+       "e": 87
       },
       {
        "w": "une",
-       "s": 109,
-       "e": 112
+       "s": 97,
+       "e": 101
       },
       {
        "w": "proposition",
-       "s": 112,
-       "e": 125
+       "s": 101,
+       "e": 112
       },
       {
        "w": "apparaît",
-       "s": 125,
-       "e": 152
+       "s": 112,
+       "e": 136
       },
       {
        "w": "sur",
-       "s": 152,
-       "e": 155
+       "s": 136,
+       "e": 139
       },
       {
        "w": "son",
-       "s": 155,
-       "e": 160
+       "s": 139,
+       "e": 144
       },
       {
        "w": "téléphone.",
-       "s": 160,
-       "e": 174
+       "s": 144,
+       "e": 154
       }
      ]
     },
     {
      "text": "Il peut alors accepter ou refuser la livraison.",
-     "start": 208,
-     "end": 291,
+     "start": 185,
+     "end": 267,
      "words": [
       {
-       "w": "il",
-       "s": 208,
-       "e": 213
+       "w": "Il",
+       "s": 185,
+       "e": 189
       },
       {
        "w": "peut",
-       "s": 213,
-       "e": 218
+       "s": 189,
+       "e": 195
       },
       {
        "w": "alors",
-       "s": 218,
-       "e": 225
+       "s": 195,
+       "e": 202
       },
       {
        "w": "accepter",
-       "s": 225,
-       "e": 245
+       "s": 202,
+       "e": 223
       },
       {
        "w": "ou",
-       "s": 245,
-       "e": 252
+       "s": 223,
+       "e": 229
       },
       {
        "w": "refuser",
-       "s": 252,
-       "e": 266
+       "s": 229,
+       "e": 242
       },
       {
        "w": "la",
-       "s": 266,
-       "e": 270
+       "s": 242,
+       "e": 246
       },
       {
        "w": "livraison.",
-       "s": 270,
-       "e": 285
+       "s": 246,
+       "e": 260
       }
      ]
     },
     {
      "text": "Une fois acceptée, la mission lui est attribuée.",
-     "start": 309,
-     "end": 398,
+     "start": 285,
+     "end": 368,
      "words": [
       {
        "w": "Une",
-       "s": 309,
-       "e": 314
+       "s": 285,
+       "e": 290
       },
       {
        "w": "fois",
-       "s": 314,
-       "e": 320
+       "s": 290,
+       "e": 295
       },
       {
        "w": "accepté,",
-       "s": 320,
-       "e": 339
+       "s": 295,
+       "e": 314
       },
       {
        "w": "la",
-       "s": 348,
-       "e": 352
+       "s": 324,
+       "e": 328
       },
       {
        "w": "mission",
-       "s": 352,
-       "e": 362
+       "s": 328,
+       "e": 336
       },
       {
        "w": "lui",
-       "s": 362,
-       "e": 369
+       "s": 336,
+       "e": 343
       },
       {
        "w": "est",
-       "s": 369,
-       "e": 374
+       "s": 343,
+       "e": 347
       },
       {
        "w": "attribuée.",
-       "s": 374,
-       "e": 391
+       "s": 347,
+       "e": 364
       }
      ]
     }
@@ -994,153 +994,153 @@
   {
    "id": "s06",
    "title": "Préparation du repas",
-   "start": 3281,
-   "duration": 496,
+   "start": 3040,
+   "duration": 471,
    "voiceStart": 48,
-   "voiceFrames": 310,
+   "voiceFrames": 285,
    "voiceFile": "voice/s06.wav",
    "sentences": [
     {
      "text": "Pendant ce temps, le restaurant reçoit la commande et commence sa préparation.",
      "start": 48,
-     "end": 202,
+     "end": 190,
      "words": [
       {
        "w": "Pendant",
        "s": 48,
-       "e": 63
+       "e": 57
       },
       {
        "w": "ce",
-       "s": 63,
-       "e": 67
+       "s": 57,
+       "e": 61
       },
       {
        "w": "temps,",
-       "s": 67,
-       "e": 76
+       "s": 61,
+       "e": 67
       },
       {
        "w": "le",
-       "s": 89,
-       "e": 93
+       "s": 78,
+       "e": 81
       },
       {
        "w": "restaurant",
-       "s": 93,
-       "e": 107
+       "s": 81,
+       "e": 94
       },
       {
        "w": "reçoit",
-       "s": 107,
-       "e": 124
+       "s": 94,
+       "e": 107
       },
       {
        "w": "la",
-       "s": 124,
-       "e": 127
+       "s": 107,
+       "e": 110
       },
       {
        "w": "commande",
-       "s": 127,
-       "e": 148
+       "s": 110,
+       "e": 126
       },
       {
        "w": "et",
-       "s": 148,
-       "e": 151
+       "s": 126,
+       "e": 129
       },
       {
        "w": "commence",
-       "s": 151,
-       "e": 162
+       "s": 129,
+       "e": 137
       },
       {
        "w": "sa",
-       "s": 162,
-       "e": 172
+       "s": 137,
+       "e": 144
       },
       {
        "w": "préparation.",
-       "s": 172,
-       "e": 193
+       "s": 144,
+       "e": 163
       }
      ]
     },
     {
      "text": "L’objectif est de coordonner le temps de préparation avec l’arrivée du livreur.",
-     "start": 220,
-     "end": 357,
+     "start": 208,
+     "end": 333,
      "words": [
       {
        "w": "L",
-       "s": 220,
-       "e": 224
+       "s": 208,
+       "e": 212
       },
       {
        "w": "'objectif",
-       "s": 224,
-       "e": 244
+       "s": 212,
+       "e": 228
       },
       {
        "w": "est",
-       "s": 244,
-       "e": 247
+       "s": 228,
+       "e": 231
       },
       {
        "w": "de",
-       "s": 247,
-       "e": 250
+       "s": 231,
+       "e": 234
       },
       {
        "w": "coordonner",
-       "s": 250,
-       "e": 266
+       "s": 234,
+       "e": 249
       },
       {
        "w": "le",
-       "s": 266,
-       "e": 270
+       "s": 249,
+       "e": 252
       },
       {
        "w": "temps",
-       "s": 270,
-       "e": 277
+       "s": 252,
+       "e": 258
       },
       {
        "w": "de",
-       "s": 277,
-       "e": 281
+       "s": 258,
+       "e": 261
       },
       {
        "w": "préparation",
-       "s": 281,
-       "e": 304
+       "s": 261,
+       "e": 283
       },
       {
        "w": "avec",
-       "s": 304,
-       "e": 314
+       "s": 283,
+       "e": 295
       },
       {
        "w": "l",
-       "s": 314,
-       "e": 321
+       "s": 295,
+       "e": 300
       },
       {
        "w": "'arrivée",
-       "s": 321,
-       "e": 331
+       "s": 300,
+       "e": 309
       },
       {
        "w": "du",
-       "s": 331,
-       "e": 334
+       "s": 309,
+       "e": 313
       },
       {
        "w": "livreur.",
-       "s": 334,
-       "e": 351
+       "s": 313,
+       "e": 327
       }
      ]
     }
@@ -1149,133 +1149,133 @@
   {
    "id": "s07",
    "title": "Le livreur rejoint le restaurant",
-   "start": 3759,
-   "duration": 417,
+   "start": 3493,
+   "duration": 358,
    "voiceStart": 27,
-   "voiceFrames": 312,
+   "voiceFrames": 253,
    "voiceFile": "voice/s07.wav",
    "sentences": [
     {
      "text": "Le livreur se dirige maintenant vers le restaurant.",
      "start": 27,
-     "end": 120,
+     "end": 104,
      "words": [
       {
        "w": "Le",
        "s": 27,
-       "e": 33
+       "e": 31
       },
       {
        "w": "livreur",
-       "s": 33,
-       "e": 49
+       "s": 31,
+       "e": 44
       },
       {
        "w": "se",
-       "s": 49,
-       "e": 55
+       "s": 44,
+       "e": 47
       },
       {
        "w": "dirige",
-       "s": 55,
-       "e": 70
+       "s": 47,
+       "e": 58
       },
       {
        "w": "maintenant",
-       "s": 70,
-       "e": 80
+       "s": 58,
+       "e": 69
       },
       {
        "w": "vers",
-       "s": 80,
-       "e": 89
+       "s": 69,
+       "e": 74
       },
       {
        "w": "le",
-       "s": 89,
-       "e": 94
+       "s": 74,
+       "e": 78
       },
       {
        "w": "restaurant.",
-       "s": 94,
-       "e": 108
+       "s": 78,
+       "e": 91
       }
      ]
     },
     {
      "text": "L’application lui fournit un itinéraire et actualise les informations nécessaires à son déplacement.",
-     "start": 138,
-     "end": 339,
+     "start": 122,
+     "end": 279,
      "words": [
       {
        "w": "L",
-       "s": 138,
-       "e": 145
+       "s": 122,
+       "e": 125
       },
       {
        "w": "'application",
-       "s": 145,
-       "e": 164
+       "s": 125,
+       "e": 141
       },
       {
        "w": "lui",
-       "s": 164,
-       "e": 169
+       "s": 141,
+       "e": 145
       },
       {
        "w": "fournit",
-       "s": 169,
-       "e": 185
+       "s": 145,
+       "e": 157
       },
       {
        "w": "un",
-       "s": 185,
-       "e": 189
+       "s": 157,
+       "e": 160
       },
       {
        "w": "itinéraire",
-       "s": 189,
-       "e": 214
+       "s": 160,
+       "e": 185
       },
       {
        "w": "et",
-       "s": 214,
-       "e": 219
+       "s": 185,
+       "e": 193
       },
       {
        "w": "actualise",
-       "s": 219,
-       "e": 244
+       "s": 193,
+       "e": 210
       },
       {
        "w": "les",
-       "s": 244,
-       "e": 249
+       "s": 210,
+       "e": 213
       },
       {
        "w": "informations",
-       "s": 249,
-       "e": 262
+       "s": 213,
+       "e": 223
       },
       {
        "w": "nécessaires",
-       "s": 262,
-       "e": 299
+       "s": 223,
+       "e": 250
       },
       {
        "w": "à",
-       "s": 299,
-       "e": 303
+       "s": 250,
+       "e": 254
       },
       {
        "w": "son",
-       "s": 303,
-       "e": 309
+       "s": 254,
+       "e": 258
       },
       {
        "w": "déplacement.",
-       "s": 309,
-       "e": 330
+       "s": 258,
+       "e": 274
       }
      ]
     }
@@ -1284,138 +1284,138 @@
   {
    "id": "s08",
    "title": "Récupération de la commande",
-   "start": 4158,
-   "duration": 389,
+   "start": 3833,
+   "duration": 355,
    "voiceStart": 27,
-   "voiceFrames": 290,
+   "voiceFrames": 256,
    "voiceFile": "voice/s08.wav",
    "sentences": [
     {
      "text": "Une fois sur place, le livreur récupère la commande.",
      "start": 27,
-     "end": 121,
+     "end": 125,
      "words": [
       {
        "w": "Une",
        "s": 27,
-       "e": 32
+       "e": 31
       },
       {
        "w": "fois",
-       "s": 32,
-       "e": 38
+       "s": 31,
+       "e": 37
       },
       {
        "w": "sur",
-       "s": 38,
-       "e": 44
+       "s": 37,
+       "e": 42
       },
       {
        "w": "place,",
-       "s": 44,
-       "e": 52
+       "s": 42,
+       "e": 50
       },
       {
        "w": "le",
-       "s": 65,
-       "e": 68
+       "s": 58,
+       "e": 61
       },
       {
        "w": "livreur",
-       "s": 68,
-       "e": 81
+       "s": 61,
+       "e": 73
       },
       {
        "w": "récupère",
-       "s": 81,
-       "e": 97
+       "s": 73,
+       "e": 87
       },
       {
        "w": "la",
-       "s": 97,
-       "e": 101
+       "s": 87,
+       "e": 90
       },
       {
        "w": "commande.",
-       "s": 101,
-       "e": 116
+       "s": 90,
+       "e": 106
       }
      ]
     },
     {
      "text": "Le système actualise son statut et peut désormais suivre la progression de la livraison.",
-     "start": 139,
-     "end": 317,
+     "start": 143,
+     "end": 283,
      "words": [
       {
        "w": "Le",
-       "s": 139,
+       "s": 143,
        "e": 146
       },
       {
        "w": "système",
        "s": 146,
-       "e": 159
+       "e": 156
       },
       {
        "w": "actualise",
-       "s": 159,
-       "e": 183
+       "s": 156,
+       "e": 177
       },
       {
        "w": "son",
-       "s": 183,
-       "e": 190
+       "s": 177,
+       "e": 182
       },
       {
        "w": "statut",
-       "s": 190,
-       "e": 203
+       "s": 182,
+       "e": 194
       },
       {
        "w": "et",
-       "s": 203,
-       "e": 214
+       "s": 194,
+       "e": 207
       },
       {
        "w": "peut",
-       "s": 214,
-       "e": 219
+       "s": 207,
+       "e": 211
       },
       {
        "w": "désormais",
-       "s": 219,
-       "e": 239
+       "s": 211,
+       "e": 225
       },
       {
        "w": "suivre",
-       "s": 239,
-       "e": 249
+       "s": 225,
+       "e": 232
       },
       {
        "w": "la",
-       "s": 249,
-       "e": 260
+       "s": 232,
+       "e": 240
       },
       {
        "w": "progression",
-       "s": 260,
-       "e": 276
+       "s": 240,
+       "e": 252
       },
       {
        "w": "de",
-       "s": 276,
-       "e": 288
+       "s": 252,
+       "e": 259
       },
       {
        "w": "la",
-       "s": 288,
-       "e": 292
+       "s": 259,
+       "e": 262
       },
       {
        "w": "livraison.",
-       "s": 292,
-       "e": 308
+       "s": 262,
+       "e": 276
       }
      ]
     }
@@ -1424,168 +1424,168 @@
   {
    "id": "s09",
    "title": "Livraison au client",
-   "start": 4529,
-   "duration": 609,
+   "start": 4170,
+   "duration": 568,
    "voiceStart": 30,
-   "voiceFrames": 363,
+   "voiceFrames": 322,
    "voiceFile": "voice/s09.wav",
    "sentences": [
     {
      "text": "Le livreur prend ensuite la route vers le client.",
      "start": 30,
-     "end": 120,
+     "end": 115,
      "words": [
       {
        "w": "Le",
        "s": 30,
-       "e": 38
+       "e": 34
       },
       {
        "w": "livreur",
-       "s": 38,
-       "e": 53
+       "s": 34,
+       "e": 47
       },
       {
        "w": "prend",
-       "s": 53,
-       "e": 61
+       "s": 47,
+       "e": 52
       },
       {
        "w": "ensuite",
-       "s": 61,
-       "e": 73
+       "s": 52,
+       "e": 63
       },
       {
        "w": "la",
-       "s": 73,
-       "e": 82
+       "s": 63,
+       "e": 71
       },
       {
        "w": "route",
-       "s": 82,
-       "e": 88
+       "s": 71,
+       "e": 76
       },
       {
        "w": "vers",
-       "s": 88,
-       "e": 96
+       "s": 76,
+       "e": 82
       },
       {
        "w": "le",
-       "s": 96,
-       "e": 101
+       "s": 82,
+       "e": 87
       },
       {
        "w": "client.",
-       "s": 101,
-       "e": 110
+       "s": 87,
+       "e": 96
       }
      ]
     },
     {
      "text": "Grâce aux informations de localisation et à la navigation, le système peut estimer sa progression jusqu’à la destination finale.",
-     "start": 138,
-     "end": 393,
+     "start": 133,
+     "end": 352,
      "words": [
       {
        "w": "Grâce",
-       "s": 138,
-       "e": 151
+       "s": 133,
+       "e": 143
       },
       {
        "w": "aux",
-       "s": 151,
-       "e": 155
+       "s": 143,
+       "e": 146
       },
       {
        "w": "informations",
-       "s": 155,
-       "e": 169
+       "s": 146,
+       "e": 156
       },
       {
        "w": "de",
-       "s": 169,
-       "e": 183
+       "s": 156,
+       "e": 168
       },
       {
        "w": "localisation",
-       "s": 183,
-       "e": 209
+       "s": 168,
+       "e": 191
       },
       {
        "w": "et",
-       "s": 209,
-       "e": 219
+       "s": 191,
+       "e": 203
       },
       {
        "w": "à",
-       "s": 219,
-       "e": 222
+       "s": 203,
+       "e": 206
       },
       {
        "w": "la",
-       "s": 222,
-       "e": 225
+       "s": 206,
+       "e": 208
       },
       {
        "w": "navigation,",
-       "s": 225,
-       "e": 242
+       "s": 208,
+       "e": 224
       },
       {
        "w": "le",
-       "s": 259,
-       "e": 264
+       "s": 239,
+       "e": 242
       },
       {
        "w": "système",
-       "s": 264,
-       "e": 276
+       "s": 242,
+       "e": 252
       },
       {
        "w": "peut",
-       "s": 276,
-       "e": 287
+       "s": 252,
+       "e": 259
       },
       {
        "w": "estimer",
-       "s": 287,
-       "e": 303
+       "s": 259,
+       "e": 273
       },
       {
        "w": "sa",
-       "s": 303,
-       "e": 307
+       "s": 273,
+       "e": 276
       },
       {
        "w": "progression",
-       "s": 307,
-       "e": 322
+       "s": 276,
+       "e": 291
       },
       {
        "w": "jusqu",
-       "s": 322,
-       "e": 339
+       "s": 291,
+       "e": 306
       },
       {
        "w": "'à",
-       "s": 339,
-       "e": 346
+       "s": 306,
+       "e": 311
       },
       {
        "w": "la",
-       "s": 346,
-       "e": 349
+       "s": 311,
+       "e": 314
       },
       {
        "w": "destination",
-       "s": 349,
-       "e": 367
+       "s": 314,
+       "e": 330
       },
       {
        "w": "finale.",
-       "s": 367,
-       "e": 381
+       "s": 330,
+       "e": 341
       }
      ]
     }
@@ -1594,16 +1594,16 @@
   {
    "id": "s10",
    "title": "La livraison est terminée",
-   "start": 5120,
-   "duration": 797,
+   "start": 4720,
+   "duration": 737,
    "voiceStart": 30,
-   "voiceFrames": 527,
+   "voiceFrames": 467,
    "voiceFile": "voice/s10.wav",
    "sentences": [
     {
      "text": "Et voilà.",
      "start": 30,
-     "end": 50,
+     "end": 65,
      "words": [
       {
        "w": "Et",
@@ -1619,200 +1619,200 @@
     },
     {
      "text": "En quelques minutes, une simple commande a mobilisé un réseau de serveurs, des données géographiques, des algorithmes, un restaurant et un livreur.",
-     "start": 68,
-     "end": 370,
+     "start": 83,
+     "end": 331,
      "words": [
       {
        "w": "En",
-       "s": 68,
-       "e": 77
+       "s": 83,
+       "e": 87
       },
       {
        "w": "quelques",
-       "s": 77,
-       "e": 83
+       "s": 87,
+       "e": 92
       },
       {
        "w": "minutes,",
-       "s": 83,
-       "e": 98
+       "s": 92,
+       "e": 106
       },
       {
        "w": "une",
-       "s": 107,
-       "e": 114
+       "s": 116,
+       "e": 121
       },
       {
        "w": "simple",
-       "s": 114,
-       "e": 126
+       "s": 121,
+       "e": 130
       },
       {
        "w": "commande",
-       "s": 126,
-       "e": 145
-      },
-      {
-       "w": "a",
-       "s": 145,
+       "s": 130,
        "e": 148
       },
       {
-       "w": "mobilisé",
+       "w": "a",
        "s": 148,
-       "e": 169
+       "e": 149
+      },
+      {
+       "w": "mobilisé",
+       "s": 149,
+       "e": 166
       },
       {
        "w": "un",
-       "s": 169,
-       "e": 175
+       "s": 166,
+       "e": 170
       },
       {
        "w": "réseau",
-       "s": 175,
-       "e": 187
+       "s": 170,
+       "e": 179
       },
       {
        "w": "de",
-       "s": 187,
-       "e": 189
+       "s": 179,
+       "e": 182
       },
       {
        "w": "serveurs,",
-       "s": 189,
-       "e": 209
+       "s": 182,
+       "e": 200
       },
       {
        "w": "des",
-       "s": 216,
-       "e": 222
+       "s": 205,
+       "e": 212
       },
       {
        "w": "données",
-       "s": 222,
-       "e": 231
+       "s": 212,
+       "e": 219
       },
       {
        "w": "géographiques,",
-       "s": 231,
-       "e": 259
+       "s": 219,
+       "e": 244
       },
       {
        "w": "des",
-       "s": 270,
-       "e": 273
+       "s": 251,
+       "e": 254
       },
       {
        "w": "algorithmes,",
-       "s": 273,
-       "e": 299
+       "s": 254,
+       "e": 276
       },
       {
        "w": "un",
-       "s": 307,
-       "e": 313
+       "s": 281,
+       "e": 286
       },
       {
        "w": "restaurant",
-       "s": 313,
-       "e": 326
+       "s": 286,
+       "e": 299
       },
       {
        "w": "et",
-       "s": 326,
-       "e": 340
+       "s": 299,
+       "e": 308
       },
       {
        "w": "un",
-       "s": 340,
-       "e": 344
+       "s": 308,
+       "e": 311
       },
       {
        "w": "livreur.",
-       "s": 344,
-       "e": 362
+       "s": 311,
+       "e": 326
       }
      ]
     },
     {
      "text": "C’est cette coordination technologique qui permet à Uber Eats de fonctionner à grande échelle.",
-     "start": 388,
-     "end": 557,
+     "start": 349,
+     "end": 496,
      "words": [
       {
        "w": "C",
-       "s": 388,
-       "e": 393
+       "s": 349,
+       "e": 354
       },
       {
        "w": "'est",
-       "s": 393,
-       "e": 396
+       "s": 354,
+       "e": 355
       },
       {
        "w": "cette",
-       "s": 396,
-       "e": 402
+       "s": 355,
+       "e": 361
       },
       {
        "w": "coordination",
-       "s": 402,
-       "e": 419
+       "s": 361,
+       "e": 375
       },
       {
        "w": "technologique",
-       "s": 419,
-       "e": 448
+       "s": 375,
+       "e": 401
       },
       {
        "w": "qui",
-       "s": 448,
-       "e": 455
+       "s": 401,
+       "e": 413
       },
       {
        "w": "permet",
-       "s": 455,
-       "e": 465
+       "s": 413,
+       "e": 421
       },
       {
        "w": "à",
-       "s": 465,
-       "e": 471
+       "s": 421,
+       "e": 427
       },
       {
        "w": "Uber",
-       "s": 471,
-       "e": 479
+       "s": 427,
+       "e": 432
       },
       {
        "w": "Eats",
-       "s": 479,
-       "e": 492
+       "s": 432,
+       "e": 444
       },
       {
        "w": "de",
-       "s": 492,
-       "e": 506
+       "s": 444,
+       "e": 451
       },
       {
        "w": "fonctionner",
-       "s": 506,
-       "e": 524
+       "s": 451,
+       "e": 467
       },
       {
        "w": "à",
-       "s": 524,
-       "e": 527
+       "s": 467,
+       "e": 471
       },
       {
        "w": "grande",
-       "s": 527,
-       "e": 534
+       "s": 471,
+       "e": 477
       },
       {
        "w": "échelle.",
-       "s": 534,
-       "e": 549
+       "s": 477,
+       "e": 491
       }
      ]
     }
@@ -1823,7 +1823,7 @@
   {
    "text": "Tout commence lorsqu’un client ouvre Uber Eats et passe une commande.",
    "start": 159,
-   "end": 280,
+   "end": 275,
    "lines": [
     "Tout commence lorsqu’un client ouvre",
     "Uber Eats et passe une commande."
@@ -1831,8 +1831,8 @@
   },
   {
    "text": "Mais derrière ce simple geste se déclenche un système technologique",
-   "start": 293,
-   "end": 416,
+   "start": 286,
+   "end": 384,
    "lines": [
     "Mais derrière ce simple geste se",
     "déclenche un système technologique"
@@ -1840,8 +1840,8 @@
   },
   {
    "text": "complexe qui va coordonner plusieurs acteurs en temps réel.",
-   "start": 416,
-   "end": 547,
+   "start": 384,
+   "end": 494,
    "lines": [
     "complexe qui va coordonner",
     "plusieurs acteurs en temps réel."
@@ -1849,16 +1849,16 @@
   },
   {
    "text": "Une fois la commande validée,",
-   "start": 850,
-   "end": 909,
+   "start": 794,
+   "end": 841,
    "lines": [
     "Une fois la commande validée,"
    ]
   },
   {
    "text": "les serveurs d’Uber reçoivent les informations nécessaires.",
-   "start": 909,
-   "end": 1024,
+   "start": 841,
+   "end": 938,
    "lines": [
     "les serveurs d’Uber reçoivent",
     "les informations nécessaires."
@@ -1866,8 +1866,8 @@
   },
   {
    "text": "Le système doit maintenant organiser la préparation",
-   "start": 1039,
-   "end": 1139,
+   "start": 962,
+   "end": 1042,
    "lines": [
     "Le système doit maintenant",
     "organiser la préparation"
@@ -1875,24 +1875,24 @@
   },
   {
    "text": "du repas et trouver un livreur disponible.",
-   "start": 1139,
-   "end": 1230,
+   "start": 1042,
+   "end": 1134,
    "lines": [
     "du repas et trouver un livreur disponible."
    ]
   },
   {
    "text": "Pour analyser l’espace géographique,",
-   "start": 1323,
-   "end": 1394,
+   "start": 1226,
+   "end": 1254,
    "lines": [
     "Pour analyser l’espace géographique,"
    ]
   },
   {
    "text": "Uber utilise notamment une technologie appelée H3.",
-   "start": 1394,
-   "end": 1500,
+   "start": 1254,
+   "end": 1390,
    "lines": [
     "Uber utilise notamment",
     "une technologie appelée H3."
@@ -1900,8 +1900,8 @@
   },
   {
    "text": "Elle permet de diviser la surface terrestre en cellules hexagonales.",
-   "start": 1516,
-   "end": 1648,
+   "start": 1405,
+   "end": 1520,
    "lines": [
     "Elle permet de diviser la surface",
     "terrestre en cellules hexagonales."
@@ -1909,8 +1909,8 @@
   },
   {
    "text": "Chaque cellule possède un identifiant unique.",
-   "start": 1663,
-   "end": 1736,
+   "start": 1551,
+   "end": 1627,
    "lines": [
     "Chaque cellule possède",
     "un identifiant unique."
@@ -1918,8 +1918,8 @@
   },
   {
    "text": "Cette organisation facilite l’analyse de la proximité",
-   "start": 1753,
-   "end": 1857,
+   "start": 1645,
+   "end": 1725,
    "lines": [
     "Cette organisation facilite",
     "l’analyse de la proximité"
@@ -1927,8 +1927,8 @@
   },
   {
    "text": "géographique et la gestion des données de localisation.",
-   "start": 1857,
-   "end": 1966,
+   "start": 1725,
+   "end": 1822,
    "lines": [
     "géographique et la gestion",
     "des données de localisation."
@@ -1936,16 +1936,16 @@
   },
   {
    "text": "L’algorithme analyse les possibilités.",
-   "start": 2156,
-   "end": 2224,
+   "start": 2011,
+   "end": 2081,
    "lines": [
     "L’algorithme analyse les possibilités."
    ]
   },
   {
    "text": "Il ne regarde pas uniquement qui est le plus proche.",
-   "start": 2240,
-   "end": 2333,
+   "start": 2093,
+   "end": 2172,
    "lines": [
     "Il ne regarde pas uniquement",
     "qui est le plus proche."
@@ -1953,8 +1953,8 @@
   },
   {
    "text": "Il peut également prendre en compte la disponibilité des livreurs,",
-   "start": 2348,
-   "end": 2477,
+   "start": 2184,
+   "end": 2281,
    "lines": [
     "Il peut également prendre en compte",
     "la disponibilité des livreurs,"
@@ -1962,8 +1962,8 @@
   },
   {
    "text": "le temps estimé pour rejoindre le restaurant et l’efficacité globale du trajet.",
-   "start": 2477,
-   "end": 2635,
+   "start": 2281,
+   "end": 2426,
    "lines": [
     "le temps estimé pour rejoindre le restaurant",
     "et l’efficacité globale du trajet."
@@ -1971,8 +1971,8 @@
   },
   {
    "text": "Lorsqu’un livreur est sélectionné, une proposition apparaît sur son téléphone.",
-   "start": 2843,
-   "end": 2992,
+   "start": 2632,
+   "end": 2761,
    "lines": [
     "Lorsqu’un livreur est sélectionné,",
     "une proposition apparaît sur son téléphone."
@@ -1980,8 +1980,8 @@
   },
   {
    "text": "Il peut alors accepter ou refuser la livraison.",
-   "start": 3015,
-   "end": 3103,
+   "start": 2781,
+   "end": 2867,
    "lines": [
     "Il peut alors accepter",
     "ou refuser la livraison."
@@ -1989,8 +1989,8 @@
   },
   {
    "text": "Une fois acceptée, la mission lui est attribuée.",
-   "start": 3116,
-   "end": 3209,
+   "start": 2881,
+   "end": 2971,
    "lines": [
     "Une fois acceptée,",
     "la mission lui est attribuée."
@@ -1998,8 +1998,8 @@
   },
   {
    "text": "Pendant ce temps, le restaurant reçoit la commande et commence sa préparation.",
-   "start": 3326,
-   "end": 3482,
+   "start": 3085,
+   "end": 3211,
    "lines": [
     "Pendant ce temps, le restaurant reçoit",
     "la commande et commence sa préparation."
@@ -2007,8 +2007,8 @@
   },
   {
    "text": "L’objectif est de coordonner le temps de préparation avec l’arrivée du livreur.",
-   "start": 3498,
-   "end": 3640,
+   "start": 3245,
+   "end": 3375,
    "lines": [
     "L’objectif est de coordonner le temps",
     "de préparation avec l’arrivée du livreur."
@@ -2016,8 +2016,8 @@
   },
   {
    "text": "Le livreur se dirige maintenant vers le restaurant.",
-   "start": 3783,
-   "end": 3875,
+   "start": 3517,
+   "end": 3592,
    "lines": [
     "Le livreur se dirige",
     "maintenant vers le restaurant."
@@ -2025,8 +2025,8 @@
   },
   {
    "text": "L’application lui fournit un itinéraire et actualise",
-   "start": 3894,
-   "end": 4000,
+   "start": 3612,
+   "end": 3700,
    "lines": [
     "L’application lui fournit",
     "un itinéraire et actualise"
@@ -2034,8 +2034,8 @@
   },
   {
    "text": "les informations nécessaires à son déplacement.",
-   "start": 4000,
-   "end": 4097,
+   "start": 3700,
+   "end": 3775,
    "lines": [
     "les informations nécessaires",
     "à son déplacement."
@@ -2043,8 +2043,8 @@
   },
   {
    "text": "Une fois sur place, le livreur récupère la commande.",
-   "start": 4182,
-   "end": 4282,
+   "start": 3857,
+   "end": 3947,
    "lines": [
     "Une fois sur place, le livreur",
     "récupère la commande."
@@ -2052,16 +2052,16 @@
   },
   {
    "text": "Le système actualise son statut et peut",
-   "start": 4294,
-   "end": 4374,
+   "start": 3973,
+   "end": 4041,
    "lines": [
     "Le système actualise son statut et peut"
    ]
   },
   {
    "text": "désormais suivre la progression de la livraison.",
-   "start": 4374,
-   "end": 4474,
+   "start": 4041,
+   "end": 4117,
    "lines": [
     "désormais suivre",
     "la progression de la livraison."
@@ -2069,8 +2069,8 @@
   },
   {
    "text": "Le livreur prend ensuite la route vers le client.",
-   "start": 4556,
-   "end": 4647,
+   "start": 4197,
+   "end": 4274,
    "lines": [
     "Le livreur prend ensuite",
     "la route vers le client."
@@ -2078,8 +2078,8 @@
   },
   {
    "text": "Grâce aux informations de localisation et à la navigation,",
-   "start": 4664,
-   "end": 4779,
+   "start": 4300,
+   "end": 4402,
    "lines": [
     "Grâce aux informations",
     "de localisation et à la navigation,"
@@ -2087,8 +2087,8 @@
   },
   {
    "text": "le système peut estimer sa progression jusqu’à la destination finale.",
-   "start": 4785,
-   "end": 4918,
+   "start": 4406,
+   "end": 4519,
    "lines": [
     "le système peut estimer sa progression",
     "jusqu’à la destination finale."
@@ -2096,16 +2096,16 @@
   },
   {
    "text": "Et voilà.",
-   "start": 5147,
-   "end": 5183,
+   "start": 4747,
+   "end": 4783,
    "lines": [
     "Et voilà."
    ]
   },
   {
    "text": "En quelques minutes, une simple commande a mobilisé un réseau de serveurs,",
-   "start": 5185,
-   "end": 5333,
+   "start": 4800,
+   "end": 4922,
    "lines": [
     "En quelques minutes, une simple commande",
     "a mobilisé un réseau de serveurs,"
@@ -2113,8 +2113,8 @@
   },
   {
    "text": "des données géographiques, des algorithmes, un restaurant et un livreur.",
-   "start": 5333,
-   "end": 5490,
+   "start": 4922,
+   "end": 5054,
    "lines": [
     "des données géographiques, des algorithmes,",
     "un restaurant et un livreur."
@@ -2122,8 +2122,8 @@
   },
   {
    "text": "C’est cette coordination technologique qui permet",
-   "start": 5505,
-   "end": 5582,
+   "start": 5066,
+   "end": 5138,
    "lines": [
     "C’est cette coordination",
     "technologique qui permet"
@@ -2131,8 +2131,8 @@
   },
   {
    "text": "à Uber Eats de fonctionner à grande échelle.",
-   "start": 5582,
-   "end": 5677,
+   "start": 5138,
+   "end": 5219,
    "lines": [
     "à Uber Eats de fonctionner",
     "à grande échelle."

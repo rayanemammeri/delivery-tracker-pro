@@ -1,173 +1,173 @@
 1
-00:00:05,300 --> 00:00:09,333
+00:00:05,300 --> 00:00:09,167
 Tout commence lorsqu’un client ouvre
 Uber Eats et passe une commande.
 
 2
-00:00:09,767 --> 00:00:13,867
+00:00:09,533 --> 00:00:12,800
 Mais derrière ce simple geste se
 déclenche un système technologique
 
 3
-00:00:13,867 --> 00:00:18,233
+00:00:12,800 --> 00:00:16,467
 complexe qui va coordonner
 plusieurs acteurs en temps réel.
 
 4
-00:00:28,333 --> 00:00:30,300
+00:00:26,467 --> 00:00:28,033
 Une fois la commande validée,
 
 5
-00:00:30,300 --> 00:00:34,133
+00:00:28,033 --> 00:00:31,267
 les serveurs d’Uber reçoivent
 les informations nécessaires.
 
 6
-00:00:34,633 --> 00:00:37,967
+00:00:32,067 --> 00:00:34,733
 Le système doit maintenant
 organiser la préparation
 
 7
-00:00:37,967 --> 00:00:41,000
+00:00:34,733 --> 00:00:37,800
 du repas et trouver un livreur disponible.
 
 8
-00:00:44,100 --> 00:00:46,467
+00:00:40,867 --> 00:00:41,800
 Pour analyser l’espace géographique,
 
 9
-00:00:46,467 --> 00:00:50,000
+00:00:41,800 --> 00:00:46,333
 Uber utilise notamment
 une technologie appelée H3.
 
 10
-00:00:50,533 --> 00:00:54,933
+00:00:46,833 --> 00:00:50,667
 Elle permet de diviser la surface
 terrestre en cellules hexagonales.
 
 11
-00:00:55,433 --> 00:00:57,867
+00:00:51,700 --> 00:00:54,233
 Chaque cellule possède
 un identifiant unique.
 
 12
-00:00:58,433 --> 00:01:01,900
+00:00:54,833 --> 00:00:57,500
 Cette organisation facilite
 l’analyse de la proximité
 
 13
-00:01:01,900 --> 00:01:05,533
+00:00:57,500 --> 00:01:00,733
 géographique et la gestion
 des données de localisation.
 
 14
-00:01:11,867 --> 00:01:14,133
+00:01:07,033 --> 00:01:09,367
 L’algorithme analyse les possibilités.
 
 15
-00:01:14,667 --> 00:01:17,767
+00:01:09,767 --> 00:01:12,400
 Il ne regarde pas uniquement
 qui est le plus proche.
 
 16
-00:01:18,267 --> 00:01:22,567
+00:01:12,800 --> 00:01:16,033
 Il peut également prendre en compte
 la disponibilité des livreurs,
 
 17
-00:01:22,567 --> 00:01:27,833
+00:01:16,033 --> 00:01:20,867
 le temps estimé pour rejoindre le restaurant
 et l’efficacité globale du trajet.
 
 18
-00:01:34,767 --> 00:01:39,733
+00:01:27,733 --> 00:01:32,033
 Lorsqu’un livreur est sélectionné,
 une proposition apparaît sur son téléphone.
 
 19
-00:01:40,500 --> 00:01:43,433
+00:01:32,700 --> 00:01:35,567
 Il peut alors accepter
 ou refuser la livraison.
 
 20
-00:01:43,867 --> 00:01:46,967
+00:01:36,033 --> 00:01:39,033
 Une fois acceptée,
 la mission lui est attribuée.
 
 21
-00:01:50,867 --> 00:01:56,067
+00:01:42,833 --> 00:01:47,033
 Pendant ce temps, le restaurant reçoit
 la commande et commence sa préparation.
 
 22
-00:01:56,600 --> 00:02:01,333
+00:01:48,167 --> 00:01:52,500
 L’objectif est de coordonner le temps
 de préparation avec l’arrivée du livreur.
 
 23
-00:02:06,100 --> 00:02:09,167
+00:01:57,233 --> 00:01:59,733
 Le livreur se dirige
 maintenant vers le restaurant.
 
 24
-00:02:09,800 --> 00:02:13,333
+00:02:00,400 --> 00:02:03,333
 L’application lui fournit
 un itinéraire et actualise
 
 25
-00:02:13,333 --> 00:02:16,567
+00:02:03,333 --> 00:02:05,833
 les informations nécessaires
 à son déplacement.
 
 26
-00:02:19,400 --> 00:02:22,733
+00:02:08,567 --> 00:02:11,567
 Une fois sur place, le livreur
 récupère la commande.
 
 27
-00:02:23,133 --> 00:02:25,800
+00:02:12,433 --> 00:02:14,700
 Le système actualise son statut et peut
 
 28
-00:02:25,800 --> 00:02:29,133
+00:02:14,700 --> 00:02:17,233
 désormais suivre
 la progression de la livraison.
 
 29
-00:02:31,867 --> 00:02:34,900
+00:02:19,900 --> 00:02:22,467
 Le livreur prend ensuite
 la route vers le client.
 
 30
-00:02:35,467 --> 00:02:39,300
+00:02:23,333 --> 00:02:26,733
 Grâce aux informations
 de localisation et à la navigation,
 
 31
-00:02:39,500 --> 00:02:43,933
+00:02:26,867 --> 00:02:30,633
 le système peut estimer sa progression
 jusqu’à la destination finale.
 
 32
-00:02:51,567 --> 00:02:52,767
+00:02:38,233 --> 00:02:39,433
 Et voilà.
 
 33
-00:02:52,833 --> 00:02:57,767
+00:02:40,000 --> 00:02:44,067
 En quelques minutes, une simple commande
 a mobilisé un réseau de serveurs,
 
 34
-00:02:57,767 --> 00:03:03,000
+00:02:44,067 --> 00:02:48,467
 des données géographiques, des algorithmes,
 un restaurant et un livreur.
 
 35
-00:03:03,500 --> 00:03:06,067
+00:02:48,867 --> 00:02:51,267
 C’est cette coordination
 technologique qui permet
 
 36
-00:03:06,067 --> 00:03:09,233
+00:02:51,267 --> 00:02:53,967
 à Uber Eats de fonctionner
 à grande échelle.
