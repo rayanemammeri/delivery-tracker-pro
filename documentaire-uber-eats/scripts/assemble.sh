@@ -23,9 +23,9 @@ ffmpeg -hide_banner -loglevel error -y -i "$P/audio.wav" \
   -c:a aac -b:a 256k "$P/audio.m4a"
 
 ffmpeg -hide_banner -loglevel error -y -i "$P/video.mp4" -i "$P/audio.m4a" -i "$SRT" \
-  -map 0:v -map 1:a -map 2:s -c:v copy -c:a copy -c:s mov_text \
+  -map 0:v -map 1:a -map 2:s -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -profile:v high -c:a copy -c:s mov_text \
   -metadata title="Comment fonctionne Uber Eats ? — documentaire animé" -metadata:s:a:0 language=fra -metadata:s:s:0 language=fra \
-  -movflags +faststart -shortest renders/documentaire_uber_eats.mp4
+  -movflags +faststart renders/documentaire_uber_eats.mp4
 
 ffmpeg -hide_banner -loglevel error -y -i "$P/video.mp4" -i "$P/audio.m4a" \
   -vf "ass=$ASS" -map 0:v -map 1:a -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -profile:v high -c:a copy \
