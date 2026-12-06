@@ -1,0 +1,184 @@
+{
+ "engine": "ElevenLabs eleven_multilingual_v2 — voix George",
+ "sampleRate": 44100,
+ "scenes": {
+  "s01": {
+   "duration": 10.958,
+   "sentences": [
+    {
+     "text": "Tout commence lorsqu’un client ouvre Uber Eats et passe une commande.",
+     "start": 0.0,
+     "end": 3.626,
+     "sim": 1.0,
+     "asr": "Tout commence lorsqu'un client ouvre Uber Eats et passe une commande.",
+     "words": [
+      {
+       "w": "Tout",
+       "s": 0.0,
+       "e": 0.12
+      },
+      {
+       "w": "commence",
+       "s": 0.12,
+       "e": 0.5
+      },
+      {
+       "w": "lorsqu",
+       "s": 0.5,
+       "e": 0.76
+      },
+      {
+       "w": "'un",
+       "s": 0.76,
+       "e": 1.0
+      },
+      {
+       "w": "client",
+       "s": 1.0,
+       "e": 1.28
+      },
+      {
+       "w": "ouvre",
+       "s": 1.28,
+       "e": 1.76
+      },
+      {
+       "w": "Uber",
+       "s": 1.76,
+       "e": 2.04
+      },
+      {
+       "w": "Eats",
+       "s": 2.04,
+       "e": 2.5
+      },
+      {
+       "w": "et",
+       "s": 2.5,
+       "e": 2.66
+      },
+      {
+       "w": "passe",
+       "s": 2.66,
+       "e": 2.84
+      },
+      {
+       "w": "une",
+       "s": 2.84,
+       "e": 3.02
+      },
+      {
+       "w": "commande.",
+       "s": 3.02,
+       "e": 3.5
+      }
+     ]
+    },
+    {
+     "text": "Mais derrière ce simple geste se déclenche un système technologique complexe qui va coordonner plusieurs acteurs en temps réel.",
+     "start": 4.226,
+     "end": 10.958,
+     "sim": 1.0,
+     "asr": "Mais derrière ce simple geste se déclenche un système technologique complexe qui va coordonner plusieurs acteurs en temps réel.",
+     "words": [
+      {
+       "w": "Mais",
+       "s": 4.226,
+       "e": 4.366
+      },
+      {
+       "w": "derrière",
+       "s": 4.366,
+       "e": 4.586
+      },
+      {
+       "w": "ce",
+       "s": 4.586,
+       "e": 4.886
+      },
+      {
+       "w": "simple",
+       "s": 4.886,
+       "e": 5.166
+      },
+      {
+       "w": "geste",
+       "s": 5.166,
+       "e": 5.766
+      },
+      {
+       "w": "se",
+       "s": 5.766,
+       "e": 5.846
+      },
+      {
+       "w": "déclenche",
+       "s": 5.846,
+       "e": 6.306
+      },
+      {
+       "w": "un",
+       "s": 6.306,
+       "e": 6.446
+      },
+      {
+       "w": "système",
+       "s": 6.446,
+       "e": 6.766
+      },
+      {
+       "w": "technologique",
+       "s": 6.766,
+       "e": 7.506
+      },
+      {
+       "w": "complexe",
+       "s": 7.506,
+       "e": 8.386
+      },
+      {
+       "w": "qui",
+       "s": 8.386,
+       "e": 8.506
+      },
+      {
+       "w": "va",
+       "s": 8.506,
+       "e": 8.626
+      },
+      {
+       "w": "coordonner",
+       "s": 8.626,
+       "e": 9.126
+      },
+      {
+       "w": "plusieurs",
+       "s": 9.126,
+       "e": 9.406
+      },
+      {
+       "w": "acteurs",
+       "s": 9.406,
+       "e": 10.026
+      },
+      {
+       "w": "en",
+       "s": 10.026,
+       "e": 10.206
+      },
+      {
+       "w": "temps",
+       "s": 10.206,
+       "e": 10.346
+      },
+      {
+       "w": "réel.",
+       "s": 10.346,
+       "e": 10.806
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
